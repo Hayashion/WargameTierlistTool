@@ -1,0 +1,1603 @@
+Tier,Name,Name2,Country,Tab
+S,Achzarit Pikud,ACHZARIT PIKUD,Israel,LOG
+S,AH-64D Longbow,AH-64D LONGBOW,United States,REC
+S,AMX-10 RC,AMX-10 RC,France,REC
+S,AMX-10 RC SB,AMX-10 RC SB,France,TNK
+S,AMX-13 VTT,AMX-13 VTT,France,VHC
+S,AMX-PRI,AMX-PRI,The Netherlands,VHC
+S,Barak II,BARAK II,Israel,PLA
+S,Bkan 1C,BKAN 1C,Sweden,SUP
+S,BM-27 Uragan,BM-27 URAGAN,Soviet Union,SUP
+S,BMPT,BMPT,Soviet Union,VHC
+S,BTR-90,BTR-90,Soviet Union,VHC
+S,BTR-T,BTR-T,Soviet Union,VHC
+S,BTR-ZD Skrezhet,BTR-ZD SKREZHET,Soviet Union,VHC
+S,BVP M-80A,BVP M-80A,Yugoslavia,VHC
+S,Challenger 2,CHALLENGER 2,United Kingdom,TNK
+S,Chu-Mat,CHU-MAT,Japan,INF
+S,Commandos '90,COMMANDOS '90,ANZAC,INF
+S,CV9030N,CV9030N,Norway,VHC
+S,Dorban-LR,DORBAN-LR,Israel,INF
+S,Dragoner,DRAGONER,Denmark,INF
+S,EF-111A Raven,EF-111A RAVEN,United States,PLA
+S,Erikoisrajajääkäri,ERIKOISRAJAJÄÄKÄRI,Finland,REC
+S,F-111C,F-111C,ANZAC,PLA
+S,F-117 Nighthawk,F-117 NIGHTHAWK,United States,PLA
+S,F-4F KWS,F-4F KWS,West Germany,PLA
+S,F-4F Peace Rhine,F-4F PEACE RHINE,West Germany,PLA
+S,Fallskjermjeger '90,FALLSKJERMJEGER '90,Norway,INF
+S,Grenadiers,GRENADIERS,The Netherlands,INF
+S,HI-45 Hera 2,HI-45 HERA 2,Yugoslavia,REC
+S,ITO 90,ITO 90,Finland,SUP
+S,J-22B Orao 2,J-22B ORAO 2,Yugoslavia,PLA
+S,Jääkäri '90,JÄÄKÄRI '90,Finland,INF
+S,K200,K200,South Korea,VHC
+S,KF-16C Block 52D,KF-16C BLOCK 52D,South Korea,PLA
+S,Kurnass,KURNASS,Israel,PLA
+S,Leclerc,LECLERC,France,TNK
+S,Legion '90,LEGION '90,France,INF
+S,Leopard C2 Mexas,LEOPARD C2 MEXAS,Canada,TNK
+S,LStR-40,LStR-40,East Germany,INF
+S,M113A3,M113A3,United States,VHC
+S,M163 CS,M163 CS,United States,VHC
+S,M270 ATACMS,M270 ATACMS,United States,SUP
+S,M270 LRM,M270 LRM,France,SUP
+S,M-84A,M-84A,Yugoslavia,TNK
+S,M-84AN,M-84AN,Yugoslavia,REC
+S,Machbet,MACHBET,Israel,SUP
+S,Mag'ach 7C Gimel,MAG'ACH 7C GIMEL,Israel,TNK
+S,Maglan,MAGLAN,Israel,REC
+S,MAR-290,MAR-290,Israel,SUP
+S,Marder 1,MARDER 1,West Germany,VHC
+S,Marder 2,MARDER 2,West Germany,VHC
+S,Mehanizovana Pes,MEHANIZOVANA PEŠ.,Yugoslavia,INF
+S,Merkava IIA,MERKAVA IIA,Israel,VHC
+S,Merkava IIIB,MERKAVA IIIB,Israel,TNK
+S,MH-60L DAP,MH-60L DAP,United States,HEL
+S,MI-8T KT,MI-8T KT,Finland,HEL
+S,MiG-29 9.13,MiG-29 9.13,Finland,PLA
+S,N-62M Super Galeb,N-62M SUPER GALEB,Yugoslavia,PLA
+S,OH-1 Ninja,OH-1 NINJA,Japan,REC
+S,OTOMATIC,OTOMATIC,Denmark,SUP
+S,Padobranci '90,PADOBRANCI '90,Yugoslavia,INF
+S,PAH-2 Tiger,PAH-2 TIGER,West Germany,REC
+S,Patriot,PATRIOT,United States,SUP
+S,PstOhj 94,PstOhj 94,Finland,INF
+S,PzMrs HS.30,PzMrs HS.30,West Germany,SUP
+S,Rafale C F1,RAFALE C F1,France,PLA
+S,RAKH 91,RAKH 91,Finland,SUP
+S,Riflemen,RIFLEMEN,United States,INF
+S,Rovait,ROVAIT,Israel,INF
+S,Rovait '90,ROVAIT '90,Israel,INF
+S,RSPVO M90 Sava,RSPVO M90 SAVA,Yugoslavia,SUP
+S,RSPVO Neva M1T,RSPVO NEVA M1T,Yugoslavia,SUP
+S,Sapery,SAPERY,Soviet Union,INF
+S,Sapery '85,SAPERY '85,Soviet Union,INF
+S,Sochong-Su,SOCHONG-SU,South Korea,INF
+S,Sochong-Su '85,SOCHONG-SU '85,South Korea,INF
+S,Stoottroepen '95,STOOTTROEPEN '95,The Netherlands,INF
+S,Stormer,STORMER,Norway,INF
+S,Stormer HVM,STORMER HVM,United Kingdom,SUP
+S,Su-27M,Su-27M,Soviet Union,PLA
+S,SVLR M-94 Plamen-S,SVLR M-94 Plamen-S,Yugoslavia,SUP
+S,Tigre HAD,TIGRE HAD,France,HEL
+S,Tigre HAP,TIGRE HAP,France,HEL
+S,VDV '90,VDV '90,Soviet Union,INF
+S,WZ-551,WZ-551,China,VHC
+S,XA-185KT,XA-185KT,Finland,VHC
+S,YPR-765-50,YPR-765-50,The Netherlands,VHC
+S,Zelda,ZELDA,Israel,VHC
+S,Zhanshi,ZHÀNSHÌ,China,INF
+S,ZSD-63C,ZSD-63C,China,VHC
+S,ZSD-90,ZSD-90,China,VHC
+A,2K22 Tunguska-M,2K22 TUNGUSKA-M,Soviet Union,SUP
+A,9K33 OSA-AK,9K33 OSA-AK,Soviet Union,SUP
+A,9K33M2 Romb,9K33M2 ROMB,Poland,SUP
+A,9K37 Buk-M1,9K37 BUK-M1,Soviet Union,SUP
+A,A-10A Thunderbolt II,A-10A THUNDERBOLT II,United States,PLA
+A,AH-1J,AH-1J,South Korea,HEL
+A,AH-1J Cobra,AH-1J COBRA,United States,REC
+A,AH-64 Escort,AH-64 ESCORT,The Netherlands,HEL
+A,AH-64A Apache,AH-64A APACHE,United States,HEL
+A,AMOS,AMOS,Sweden,SUP
+A,AMX-10P,AMX-10P,France,VHC
+A,AMX-13 FL-12,AMX-13 FL-12,The Netherlands,REC
+A,AMX-13 FL-15,AMX-13 FL-15,The Netherlands,TNK
+A,AMX-13/90,AMX-13/90,France,REC
+A,AMX-30 Roland 3,AMX-30 ROLAND 3,France,SUP
+A,AS565 Panther,AS565 PANTHER,France,HEL
+A,AS-90,AS-90,United Kingdom,SUP
+A,ATGM Milan F1,ATGM MILAN F1,France,INF
+A,ATGM Milan F3,ATGM MILAN F3,France,INF
+A,Barak,BARAK,Israel,PLA
+A,BAZ,BAZ,Israel,PLA
+A,BAZ Meshupar,BAZ MESHUPAR,Israel,PLA
+A,Bkan 1A,BKAN 1A,Sweden,SUP
+A,BM-24 (CHI),BM-24,China,SUP
+A,BM-30 Smerch,BM-30 SMERCH,Soviet Union,SUP
+A,BMP-1 (FIN),BMP-1,Finland,VHC
+A,Bochongsu,BOCHONGSU,North Korea,INF
+A,BRDM-3,BRDM-3,Soviet Union,REC
+A,BTR-80A,BTR-80A,North Korea,VHC
+A,BTR-D,BTR-D,Soviet Union,VHC
+A,Charioteer,CHARIOTEER,Finland,TNK
+A,Commandos Para,COMMANDOS PARA,France,REC
+A,Crotale,CROTALE,France,SUP
+A,EA-6B Prowler,EA-6B PROWLER,United States,PLA
+A,EF-101B Electric Voodoo,EF-101B ELECTRIC VOODOO,Canada,PLA
+A,Eurofighter Typhoon,EUROFIGHTER TYPHOON,United Kingdom,PLA
+A,F/A-18C Hornet,F/A-18C HORNET,United States,PLA
+A,F-15C Eagle,F-15C EAGLE,United States,PLA
+A,F-16A Block 15 (DEN),F-16A BLOCK 15,Denmark,PLA
+A,F-16A Block 15 OCU,F-16A BLOCK 15 OCU,The Netherlands,PLA
+A,F-16A Fighting Falcon (NOR),F-16A FIGHTING FALCON,Norway,PLA
+A,F-16A MLU (DEN),F-16A MLU,Denmark,PLA
+A,F-16A MLU (NL),F-16A MLU,The Netherlands,PLA
+A,F-16C Block 52,F-16C BLOCK 52,United States,PLA
+A,F-18C,F-18C,Finland,PLA
+A,F-4E Peace Pheasant II,F-4E PEACE PHEASANT II,South Korea,PLA
+A,Fallschirmjäger '90,FALLSCHIRMJÄGER '90,West Germany,INF
+A,Fallskärmsjägare,FALLSKÄRMSJÄGARE,Sweden,REC
+A,Fennec TOW-2,FENNEC TOW-2,Denmark,HEL
+A,Fla-Kom OSA-AK,Fla-Kom OSA-AK,East Germany,SUP
+A,Flakpz. Gepard A1,FLAKPZ. GEPARD A1,West Germany,SUP
+A,Flakpz. Gepard A2,FLAKPZ. GEPARD A2,West Germany,SUP
+A,FRP Roland 2,FRP ROLAND 2,West Germany,SUP
+A,FRP Roland 3,FRP ROLAND 3,West Germany,SUP
+A,FSK,FSK,Norway,INF
+A,FV4333 Stormer,FV4333 STORMER,United Kingdom,VHC
+A,Gavnuni,GAVNUNI,Israel,INF
+A,Gazelle 342M HOT,GAZELLE 342M HOT,France,HEL
+A,Gazelle 34IF Canon,GAZELLE 341F CANON,France,REC
+A,Gevaermenn,GEVÆRMENN,Norway,INF
+A,Gevaermenn 90,GEVÆRMENN '90,Norway,INF
+A,GW-SFL Tundscha,GW-SFL TUNDSCHA,East Germany,SUP
+A,Hachi-Nana Shiki,HACHI-NANA SHIKI,Japan,REC
+A,Haebyung '90,HAEBYUNG '90,South Korea,INF
+A,Hawk 51,HAWK 51,Finland,PLA
+A,HN-45M Gama 2,HN-45M GAMA 2,Yugoslavia,HEL
+A,Hovet,HOVET,Israel,SUP
+A,HQ-61A,HQ-61A,China,SUP
+A,HQ-7,HQ-7,China,SUP
+A,Hudou-Ren,HUDOU-REN,Japan,INF
+A,Hussards '85,HUSSARDS '85,France,REC
+A,ITO 96,ITO 96,Finland,SUP
+A,ITPSV SU-57-2,ITPSV SU-57-2,Finland,SUP
+A,Jääkäri,JÄÄKÄRI,Finland,INF
+A,Jaegere,JÆGERE,Denmark,REC
+A,Jaegere '90,JÆGERE '90,Denmark,REC
+A,Jaguar GR.1,JAGUAR GR.1,United Kingdom,PLA
+A,JH-7,JH-7,China,PLA
+A,K1,K1,South Korea,TNK
+A,K263,K263,South Korea,SUP
+A,K277 Jihwi-Cha,K277 JIHWI-CHA,South Korea,LOG
+A,Ka-29TB,Ka-29TB,Soviet Union,HEL
+A,KAFV 25,KAFV 25,South Korea,VHC
+A,KF-16C,KF-16C,South Korea,PLA
+A,Korps Mariniers '95,KORPS MARINIERS '95,The Netherlands,INF
+A,KUB-M4,KUB-M4,Czechoslavakia,SUP
+A,Kyu-Maru Shiki,KYU-MARU SHIKI,Japan,TNK
+A,L-17K,L-17K,Yugoslavia,PLA
+A,L-19,L-19,Yugoslavia,PLA
+A,Lavi,LAVI,Israel,PLA
+A,Lehka Pechota,LEHKA PECHOTA,Czechoslavakia,INF
+A,Leopard 2A4,LEOPARD 2A4,West Germany,TNK
+A,Leopard 2A4 NL,LEOPARD 2A4 NL,The Netherlands,TNK
+A,Leopard Verkenning,LEOPARD VERKENNING,The Netherlands,REC
+A,Lie Ren,LIÈ RÉN,China,REC
+A,Light Riflemen,LIGHT RIFLEMEN,United States,INF
+A,Light Riflemen '90,LIGHT RIFLEMEN '90,United States,INF
+A,Livgarden,LIVGARDEN,Denmark,INF
+A,Livgarden '85,LIVGARDEN '85,Denmark,INF
+A,Lvgrp RBS 90,Lvgrp RBS 90,Sweden,INF
+A,LVKV 90,LVKV 90,Sweden,SUP
+A,Lynx AH.7,LYNX AH.7,United Kingdom,HEL
+A,M/113G,M/113G,Denmark,VHC
+A,M1 Abrams,M1 ABRAMS,United States,TNK
+A,M163 Pivads,M163 PIVADS,United States,SUP
+A,M1A1(HA) Abrams,M1A1(HA) ABRAMS,United States,TNK
+A,M1A1(HC) Abrams,M1A1(HC) ABRAMS,United States,TNK
+A,M1A2 Abrams,M1A2 ABRAMS,United States,TNK
+A,M36,M36,South Korea,VHC
+A,M3A1 Bradley CFV,M3A1 BRADLEY CFV,United States,REC
+A,M3A2 Bradley CFV,M3A2 BRADLEY CFV,United States,REC
+A,M41A1,M41A1,Denmark,REC
+A,M6 Mosegris,M6 MOSEGRIS,Denmark,VHC
+A,M67-Han,M67-HAN,Japan,INF
+A,M727 I-Hawk PIP III,M727 I-HAWK PIP III,United States,SUP
+A,M-91 Vihor,M-91 VIHOR,Yugoslavia,TNK
+A,M-91A Vihor,M-91A VIHOR,Yugoslavia,TNK
+A,MAZ-543 NEWA-SC,MAZ-543 NEWA-SC,Poland,SUP
+A,Merkava IIID Baz,MERKAVA IIID BAZ,Israel,TNK
+A,MESAYA'AT,MESAYA'AT,Israel,INF
+A,Mi-17,Mi-17,Czechoslavakia,HEL
+A,Mi-24D,Mi-24D,Soviet Union,HEL
+A,Mi-24VP,Mi-24VP,Soviet Union,HEL
+A,Mi-35,Mi-35,Czechoslavakia,HEL
+A,Mi-8MTV,Mi-8MTV,Soviet Union,HEL
+A,MiG-21Bis (FIN),MiG-21Bis,Finland,PLA
+A,MiG-21Bis Lazur,MiG-21Bis LAZUR,East Germany,PLA
+A,MiG-25PD,MiG-25PD,Soviet Union,PLA
+A,MiG-29 9-12A,MIG-29 9-12A,Czechoslavakia,PLA
+A,MiG-29 9-13S (POL),MiG-29 9-13S,Poland,PLA
+A,Milan 1,MILAN 1,United Kingdom,INF
+A,Mirage 2000C RDI,MIRAGE 2000C RDI,France,PLA
+A,Mirage F1C-200,MIRAGE F1C-200,France,PLA
+A,Mot. Schützen,MOT.-SCHÜTZEN,East Germany,INF
+A,Motostrelci,MOTOSTRELCI,Czechoslavakia,INF
+A,Natres,NATRES,The Netherlands,INF
+A,NEWA-SC,MAZ-543 NEWA-SC,Poland,SUP
+A,NM135,NM135,Norway,VHC
+A,NOAH,NOAH,Norway,SUP
+A,Norrlandsjägare,NORRLANDSJÄGARE,Sweden,INF
+A,OH-6D,OH-6D,Japan,REC
+A,OSA-AK,OSA-AK,Czechoslavakia,SUP
+A,OT M-60PB,OT M-60PB,Yugoslavia,VHC
+A,Pancerovnici,PANCÉROVNÍCI,Czechoslavakia,INF
+A,Panssarijääkäri '90,PANSSARIJÄÄKÄRI '90,Finland,INF
+A,Panzergrenadiere '90,PANZERGRENADIERE '90,West Germany,INF
+A,PGZ-80,PGZ-80,China,SUP
+A,PORS Drug,PORS DRUG,Yugoslavia,INF
+A,PPK Fagot,PPK FAGOT,Poland,INF
+A,PPZR Grom,PPZR GROM,Poland,INF
+A,Proleteri,PROLETERI,Yugoslavia,INF
+A,Proleteri '90,PROLETERI '90,Yugoslavia,INF
+A,Promet,PROMET,Poland,VHC
+A,Pruzkumnici,PRUZKUMNÍCI,Czechoslavakia,REC
+A,PT-91 Twardy,PT-91 TWARDY,Poland,TNK
+A,PTRS Fagot,PTRS FAGOT,Czechoslavakia,INF
+A,PTRS Konkurs-M,PTRS KONKURS-M,Czechoslavakia,INF
+A,PTUR Faktoriya,PTUR FAKTORIYA,Soviet Union,INF
+A,PTUR Konkurs-M,PTUR KONKURS-M,Soviet Union,INF
+A,Puma 330H Cassiopee,PUMA 330H CASSIOPEE,France,HEL
+A,Pvgrp RBS 56,Pvgrp RBS 56,Sweden,INF
+A,PzMrs M113,PzMrs M113,West Germany,SUP
+A,PZRK Igla,PZRK IGLA,Soviet Union,INF
+A,PZRK IGLA-N,PZRK IGLA-N,Soviet Union,INF
+A,Rangers,RANGERS,United States,REC
+A,Razvedka,RAZVEDKA,Soviet Union,REC
+A,Reservistes,RESERVISTES,France,INF
+A,Riflemen '90,RIFLEMEN '90,United States,INF
+A,RIMa '85,RIMa '85,France,INF
+A,RSPVO Neva M1,RSPVO NEVA M1,Yugoslavia,SUP
+A,SA.342 HOT,SA.342 HOT,China,HEL
+A,SBS,SBS,United Kingdom,REC
+A,Scout Defender,SCOUT DEFENDER,Denmark,REC
+A,Shayetet 13,SHAYETET 13,Israel,INF
+A,ShM vz.82 PRAM-S,ShM vz.82 PRAM-S,Czechoslavakia,VHC
+A,ShM vz.85 Pram-S,ShM vz.85 PRAM-S,Czechoslavakia,SUP
+A,Sissi,SISSI,Finland,REC
+A,SMAW,SMAW,United States,INF
+A,SPAT BOV 3,SPAT BOV 3,Yugoslavia,SUP
+A,Specialni Jednotky '90,SPECIÁLNÍ JEDNOTKY '90,Czechoslavakia,REC
+A,Spetsnaz GRU,SPETSNAZ GRU,Soviet Union,REC
+A,Stormingenior '90,STORMINGENIOR '90,Norway,INF
+A,STRF 9040,STRF 9040,Sweden,VHC
+A,Stripbv 90,STRIPBV 90,Sweden,LOG
+A,Strv 121,STRV 121,Sweden,TNK
+A,Su-122-54,SU-122-54,Soviet Union,VHC
+A,Su-25T,Su-25T,Soviet Union,PLA
+A,Su-27PU,Su-27PU,Soviet Union,PLA
+A,T-55M Pionpsv,T-55M Pionpsv,Finland,REC
+A,T-64BV,T-64BV,Soviet Union,TNK
+A,T-72A,T-72A,Soviet Union,TNK
+A,T-72BU,T-72BU,Soviet Union,TNK
+A,T-72M1 Wilk,T-72M1 WILK,Poland,TNK
+A,T-72M1M,T-72M1M,Czechoslavakia,TNK
+A,T-72M2 Wilk,T-72M2 WILK,Poland,TNK
+A,T-80,T-80,Soviet Union,TNK
+A,T-80UK,T-80UK,Soviet Union,LOG
+A,T-80UM,T-80UM,Soviet Union,TNK
+A,T-90S,T-90S,North Korea,TNK
+A,Telakrh 84,TELAKRH 84,Finland,SUP
+A,Teukjeonsa,TEUKJEONSA,South Korea,REC
+A,TGB 13,TGB 13,Sweden,VHC
+A,Tornado F.2,TORNADO F.2,United Kingdom,PLA
+A,TOS-1 Buratino,TOS-1 BURATINO,Soviet Union,SUP
+A,Type 80 SPAAG,TYPE 80 SPAAG,North Korea,SUP
+A,Tzefa B,TZEFA B,Israel,HEL
+A,Tzefa E,TZEFA E,Israel,HEL
+A,VAB T20/13,VAB T20/13,France,VHC
+A,VTT-323 120mm,VTT-323 120mm,North Korea,SUP
+A,VTT-323 Hwasung-Chong,VTT-323 HWASUNG-CHONG,North Korea,VHC
+A,W-3W Sokol,W-3W SOKÓL,Poland,HEL
+A,YAK-141,YAK-141,Soviet Union,PLA
+A,YAS'UR Nimrod,YAS'UR NIMROD,Israel,HEL
+A,Yebigun,YEBIGUN,South Korea,INF
+A,YW-381,YW-381,China,SUP
+A,Z-9A,Z-9A,China,HEL
+A,ZTQ-62G,ZTQ-62G,China,REC
+A,15pts wheeled recon transports,15pts wheeled recon transports,MISC,MISC
+A,20pts Supply Vehicles,20pts Supply Vehicles,MISC,MISC
+A,30pts Supply Vehicles,30pts Supply Vehicles,MISC,MISC
+A,Infantry CVs,Infantry CVs,MISC,MISC
+A,FOB,FOB,MISC,MISC
+B,107 MSP,107 MSP,Japan,SUP
+B,203 SP,203 SP,Japan,SUP
+B,2K22 Tunguska,2K22 TUNGUSKA,Soviet Union,SUP
+B,2S19 MSTA-S,2S19 MSTA-S,Soviet Union,SUP
+B,2S7 Pion,2S7 PION,Soviet Union,SUP
+B,2S7 Pivonka,2S7 PIVONKA,Czechoslavakia,SUP
+B,2s7 Piwonia,2S7 PIWONIA,Poland,SUP
+B,2S7M Malka,2S7M MALKA,Soviet Union,SUP
+B,9K33 OSA,9K33 OSA,Soviet Union,SUP
+B,9K33 OSA-AKM,9K33 OSA-AKM,Soviet Union,SUP
+B,9K330 Tor,9K330 TOR,Soviet Union,SUP
+B,9K33M3 Romb,9K33M3 ROMB,Poland,SUP
+B,A-4K Kahu,A-4K KAHU,ANZAC,PLA
+B,Achzarit,ACHZARIT,Israel,VHC
+B,AH-1E Cobra,AH-1E COBRA,United States,HEL
+B,AH-1F Cobra,AH-1F COBRA,United States,HEL
+B,AH-1S,AH-1S,South Korea,HEL
+B,AH-1T,AH-1T,South Korea,HEL
+B,AH-1T Seacobra IP,AH-1T SEACOBRA IP,United States,HEL
+B,AH-1W Supercobra,AH-1W SUPERCOBRA,United States,HEL
+B,AH-64 TD,AH-64 TD,The Netherlands,HEL
+B,AHS Mi-2,AHS Mi-2,East Germany,REC
+B,AJS 37 Viggen,AJS 37 VIGGEN,Sweden,PLA
+B,Alouette II,ALOUETTE II,Finland,REC
+B,Alouette III,ALOUETTE III,France,REC
+B,AML 60,AML 60,France,SUP
+B,AML 60/20 Serval,AML 60/20 SERVAL,France,SUP
+B,ASLAV-25,ASLAV-25,ANZAC,REC
+B,ASLAV-25 TOW-2,ASLAV-25 TOW-2,ANZAC,VHC
+B,ASLAV-PC,ASLAV-PC,ANZAC,VHC
+B,ATGM Milan F2,ATGM MILAN F2,France,INF
+B,AV-8B Harrier II,AV-8B HARRIER II,United States,PLA
+B,AV-8C Harrier,AV-8C HARRIER,United States,PLA
+B,BAN-TANK FAGOT,BAN-TANK FAGOT,North Korea,INF
+B,Bardelas,BARDELAS,Israel,VHC
+B,Barkan,BARKAN,Israel,INF
+B,Bedouins,BEDOUINS,Israel,REC
+B,Bell 206,BELL 206,ANZAC,REC
+B,Bison,BISON,Canada,VHC
+B,BMP-1D,BMP-1D,Soviet Union,VHC
+B,BMD-2,BMD-2,Soviet Union,VHC
+B,BMD-3,BMD-3,Soviet Union,VHC
+B,BMP-1 TJJ,BMP-1 TJJ,Finland,REC
+B,BMP-1KT,BMP-1KT,Finland,REC
+B,BMP-2 (FIN),BMP-2,Finland,VHC
+B,BMP-2 Obr. 1986,BMP-2 Obr. 1986,Soviet Union,VHC
+B,BMP-3,BMP-3,Soviet Union,VHC
+B,Bo 105M/VBH,Bo 105M/VBH,West Germany,REC
+B,Bo 105P/BSH,Bo 105P/BSH,West Germany,HEL
+B,Bo 105P/PAH-1A1,Bo 105P/PAH-1A1,West Germany,HEL
+B,Bo-105CB,Bo-105CB,The Netherlands,REC
+B,BPzV Snezka,BPzV SNEŽKA,Czechoslavakia,REC
+B,BRDM-2,BRDM-2,Soviet Union,REC
+B,Brdska Pes,BRDSKA PEŠ.,Yugoslavia,INF
+B,BTR 40A,BTR 40A,North Korea,REC
+B,BTR-152 TCM,BTR-152 TCM,Israel,SUP
+B,BTR-152E ZPTU-2,BTR-152E ZPTU-2,Soviet Union,VHC
+B,BTR-152E ZPTU-4,BTR-152E ZPTU-4,Soviet Union,VHC
+B,BTR-50,BTR-50,Finland,VHC
+B,BTR-70 Zhalo,BTR-70 ZHALO,Soviet Union,VHC
+B,BTR-80,BTR-80,Soviet Union,VHC
+B,BVP M-80A1 Vidra,BVP M-80A1 VIDRA,Yugoslavia,VHC
+B,BVP M-96 Vidra,BVP M-96 VIDRA,Yugoslavia,VHC
+B,BVP-2 vz.86,BVP-2 vz.86,Czechoslavakia,VHC
+B,Caesar,CAESAR,France,SUP
+B,Canadian Airborne '90,CANADIAN AIRBORNE '90,Canada,INF
+B,Canadian Rifles '85,CANADIAN RIFLES '85,Canada,INF
+B,Cavalry Scouts,CAVALRY SCOUTS,United States,REC
+B,Cayuse,CAYUSE,Denmark,REC
+B,Centurion AVRE,CENTURION AVRE,United Kingdom,VHC
+B,CF-18 Hornet,CF-18 HORNET,Canada,PLA
+B,CF-188 Hornet,CF-188 HORNET,Canada,PLA
+B,CH-136,CH-136,Canada,REC
+B,Challenger 1 Mk.3,CHALLENGER 1 Mk.3,United Kingdom,TNK
+B,Chasseurs,CHASSEURS,France,INF
+B,Chasseurs '85,CHASSEURS '85,France,INF
+B,Cheetah PRTL,CHEETAH PRTL,The Netherlands,SUP
+B,Cheetah PRTL A1,CHEETAH PRTL A1,The Netherlands,SUP
+B,CH'ONMA-HO V,CH'ONMA-HO V,North Korea,TNK
+B,CMD Chieftain Mk.10,CMD CHIEFTAIN Mk.10,United Kingdom,LOG
+B,CMD M1 Abrams,CMD M1 ABRAMS,United States,LOG
+B,Commando-Marine,COMMANDO-MARINE,France,INF
+B,Comvat,COMVAT,United States,VHC
+B,Deckungsgruppe,DECKUNGSGRUPPE,West Germany,INF
+B,DHS Mi-24P,DHS Mi-24P,East Germany,HEL
+B,Doher,DOHER,Israel,SUP
+B,EOTS I-Hawk,EOTS I-Hawk,Denmark,SUP
+B,ERC-90 Sagaie,ERC-90 SAGAIE,France,VHC
+B,F 35 Draken WDNS,F 35 DRAKEN WDNS,Denmark,PLA
+B,F-1,F-1,Japan,PLA
+B,F-111F Aardvark,F-111F AARDVARK,United States,PLA
+B,F-14 Tomcat,F-14 TOMCAT,United States,SHP
+B,F-15A Eagle,F-15A EAGLE,United States,PLA
+B,F-15D Eagle,F-15D EAGLE,United States,PLA
+B,F-16A Block 5 (DEN),F-16A BLOCK 5,Denmark,PLA
+B,F-16AM,F-16AM,Norway,PLA
+B,F-4S Phantom II,F-4S PHANTOM II,United States,PLA
+B,F-5A Puff,F-5A PUFF,Norway,PLA
+B,Fallschirmjäger,FALLSCHIRMJÄGER,West Germany,INF
+B,Fennec 20mm,FENNEC 20mm,Denmark,HEL
+B,Fernspäher,FERNSPÄHER,West Germany,REC
+B,FJB-40,FJB-40,East Germany,INF
+B,Fla SFL 57-2,Fla SFL 57-2,East Germany,VHC
+B,Fla-Kom Tor,Fla-Kom TOR,East Germany,SUP
+B,Fla-Kom OSA,Fla-Kom OSA,East Germany,SUP
+B,Fla-Kom OSA-AKM,Fla-Kom OSA-AKM,East Germany,SUP
+B,Fla-Kom Strela-10M,Fla-Kom STRELA-10M,East Germany,SUP
+B,Flakpz. Gepard,FLAKPZ. GEPARD,West Germany,SUP
+B,Fla-MG SPW-152E,Fla-MG SPW-152E,East Germany,VHC
+B,Fla-SFL 2S6,Fla-SFL 2S6,East Germany,SUP
+B,Fliegerfaust 2,FLIEGERFAUST 2,West Germany,INF
+B,Formoza,FORMOZA,Poland,REC
+B,FRR Roland 3,FRR ROLAND 3,West Germany,SUP
+B,Fusiliers '90,FUSILIERS '90,United Kingdom,INF
+B,FV103 Spartan,FV103 SPARTAN,United Kingdom,VHC
+B,Gazelle 342M HOT 2,GAZELLE 342M HOT 2,France,HEL
+B,Gazelle 34IF Celtic,GAZELLE 341F CELTIC,France,HEL
+B,Gornostrelki '90,GORNOSTRELKI '90,Soviet Union,INF
+B,Granatomet AGS-17,GRANÁTOMET AGS-17,Czechoslavakia,INF
+B,Granicari,GRANICARI,Yugoslavia,REC
+B,Green Jacket,GREEN JACKET,United Kingdom,REC
+B,Gurkhas '90,GURKHAS '90,United Kingdom,INF
+B,Hachi-Kyu Shiki,HACHI-KYU SHIKI,Japan,VHC
+B,Hafiz,HAFIZ,Israel,VHC
+B,Hamer MAPATS,HAMER MAPATS,Israel,VHC
+B,Harrier GR.7,HARRIER GR.7,United Kingdom,PLA
+B,HH-10,HH-10,Finland,HEL
+B,HI-42 Hera,HI-42 HERA,Yugoslavia,REC
+B,Highlanders '90,HIGHLANDERS '90,Canada,INF
+B,HKP 6A,HKP 6A,Sweden,REC
+B,HO-42 Gazela,HO-42 GAZELA,Yugoslavia,HEL
+B,HT-40 NRZ 128,HT-40 NRZ 128,Yugoslavia,HEL
+B,Hussards,HUSSARDS,France,REC
+B,Huzaren,HUZAREN,The Netherlands,REC
+B,HYU-SAM Mistral,HYU-SAM MISTRAL,South Korea,INF
+B,HYU-SAM Stinger,HYU-SAM STINGER,South Korea,INF
+B,Igla,IGLA,North Korea,INF
+B,IKV 105,IKV 105,Sweden,VHC
+B,IL-102,IL-102,Soviet Union,PLA
+B,Ildstottegruppe '85,ILDSTOTTEGRUPPE '85,Denmark,INF
+B,ITO 78,ITO 78,Finland,INF
+B,ITO 86,ITO 86,Finland,SUP
+B,ITO 86M,ITO 86M,Finland,INF
+B,ITPSV Marksman,ITPSV MARKSMAN,Finland,SUP
+B,J-7H,J-7H,China,PLA
+B,J-8C,J-8C,China,PLA
+B,JA 37 Viggen,JA 37 VIGGEN,Sweden,PLA
+B,Jaguar A,JAGUAR A,France,PLA
+B,Jaguar GR.1A,JAGUAR GR.1A,United Kingdom,PLA
+B,JAS-39 Gripen,JAS-39 GRIPEN,Sweden,PLA
+B,JAVELIN G/L,JAVELIN G/L,Canada,INF
+B,Jeogockdae '90,JEOGOCKDAE '90,North Korea,INF
+B,Jeongchaldae,JEONGCHALDAE,North Korea,REC
+B,JH-7 Feibao,JH-7 FEIBAO,China,SHP
+B,JSDF Rangers,JSDF RANGERS,Japan,REC
+B,K242,K242,South Korea,SUP
+B,K30 Biho,K30 BIHO,South Korea,SUP
+B,K9 Thunder,K9 THUNDER,South Korea,SUP
+B,Ka-50 Akula,Ka-50 AKULA,Soviet Union,HEL
+B,Ka-52,Ka-52,Soviet Union,REC
+B,Kampfschwimmer,KAMPFSCHWIMMER,East Germany,REC
+B,Kardom,KARDOM,Israel,SUP
+B,KCT,KCT,The Netherlands,REC
+B,Kfir C.7,KFIR C.7,Israel,PLA
+B,KHS Mi-24P,KHS Mi-24P,East Germany,HEL
+B,Kin-SAM Closed Arrow,KIN-SAM CLOSED ARROW,Japan,SUP
+B,KM106,KM106,South Korea,SUP
+B,KM107,KM107,South Korea,SUP
+B,KM110,KM110,South Korea,SUP
+B,KPz T-72M1,KPz T-72M1,East Germany,TNK
+B,KPz T-72S,KPz T-72S,East Germany,TNK
+B,KPz T-72S1,KPz T-72S1,East Germany,TNK
+B,Kurnass 2000,KURNASS 2000,Israel,PLA
+B,Kustjägare '90,KUSTJÄGARE '90,Sweden,INF
+B,Kutei '90,KUTEI '90,Japan,INF
+B,Kyu-Roku Wapc,KYU-ROKU WAPC,Japan,VHC
+B,L-15M,L-15M,Yugoslavia,PLA
+B,L-18,L-18,Yugoslavia,PLA
+B,LAAD Javelin,LAAD JAVELIN,United Kingdom,INF
+B,LAAD Redeye,LAAD REDEYE,United States,INF
+B,LAAD Stinger A,LAAD STINGER A,United States,INF
+B,LAAD Stinger C,LAAD STINGER C,United States,INF
+B,Lahatut Mapats,LAHATUT MAPATS,Israel,HEL
+B,Laro Mortier,LARO MORTIER,The Netherlands,SUP
+B,Lars,LARS,West Germany,SUP
+B,Lars-2,LARS-2,West Germany,SUP
+B,LAV-25 Scout,LAV-25 SCOUT,United States,REC
+B,Leopard 1A1NO,LEOPARD 1A1NO,Norway,TNK
+B,Leopard 1A4,LEOPARD 1A4,West Germany,TNK
+B,Leopard 1A5NO2,LEOPARD 1A5NO2,Norway,TNK
+B,Leopard 2A1,LEOPARD 2A1,West Germany,TNK
+B,Leopard 2A5,LEOPARD 2A5,West Germany,TNK
+B,Leopard AS1+,LEOPARD AS1+,ANZAC,TNK
+B,Leopard C2,LEOPARD C2,Canada,TNK
+B,Li Jian,LÌ JIÀN,China,INF
+B,LLRkt M/93,LLRkt M/93,Denmark,INF
+B,LT M-80A Polo,LT M-80A POLO,Yugoslavia,VHC
+B,Lu Zhandui 90,LÙ ZHÀNDUÌ '90,China,INF
+B,Lvgrp RBS 70,Lvgrp RBS 70,Sweden,INF
+B,LVTP-7A1,LVTP-7A1,United States,VHC
+B,Lynx 3,LYNX 3,United Kingdom,HEL
+B,Lynx AH.7 20mm,LYNX AH.7 20mm,United Kingdom,HEL
+B,M/92 PNMK,M/92 PNMK,Denmark,VHC
+B,M1025 Humvee CP,M1025 HUMVEE CP,United States,LOG
+B,M106A1,M106A1,The Netherlands,SUP
+B,M106A2,M106A2,United States,SUP
+B,M107,M107,The Netherlands,SUP
+B,M109,M109,United States,SUP
+B,M109 R.C.H.A.,M109 R.C.H.A.,Canada,SUP
+B,M109A5 NL,M109A5 NL,The Netherlands,SUP
+B,M109A6 Paladin,M109A6 PALADIN,United States,SUP
+B,M110,M110,United States,SUP
+B,M110 R.A.,M110 R.A.,United Kingdom,SUP
+B,M110A2,M110A2,United States,SUP
+B,M110A2,M110A2,United States,SUP
+B,M110A2 R.A.,M110A2 R.A.,United Kingdom,SUP
+B,M113 ACAV,M113 ACAV,United States,VHC
+B,M113 ADATS,M113 ADATS,Canada,SUP
+B,M113 C&V 25mm,M113 C&V 25mm,The Netherlands,REC
+B,M113A1 Dragon,M113A1 DRAGON,United States,VHC
+B,M113A1 LRV,M113A1 LRV,ANZAC,VHC
+B,M113A3 Super Dragon,M113A3 SUPER DRAGON,United States,VHC
+B,M1992 SPAAG,M1992 SPAAG,North Korea,SUP
+B,M1A1 Abrams,M1A1 ABRAMS,United States,TNK
+B,M1IP Abrams,M1IP ABRAMS,United States,TNK
+B,M2A1 Bradley IFV,M2A1 BRADLEY IFV,United States,VHC
+B,M2A2 Bradley IFV,M2A2 BRADLEY IFV,United States,VHC
+B,M41A1,M41A1,Denmark,REC
+B,M48A3 Chaparral,M48A3 CHAPARRAL,United States,SUP
+B,M727 I-Hawk HEOS,M727 I-HAWK HEOS,The Netherlands,SUP
+B,M727 I-Hawk PIP II,M727 I-HAWK PIP II,The Netherlands,SUP
+B,M727 I-Hawk PIP II,M727 I-HAWK PIP II,The Netherlands,SUP
+B,M728 CEV,M728 CEV,United States,VHC
+B,M752 Lance,M752 LANCE,The Netherlands,SUP
+B,M8 AGS,M8 AGS,United States,TNK
+B,M-8 Grejhaund,M-8 GREJHAUND,Yugoslavia,REC
+B,M8 Panserbil,M8 PANSERBIL,Norway,REC
+B,M-84AK,M-84AK,Yugoslavia,LOG
+B,Mag'ach 6 Bet Gal,MAG'ACH 6 BET GAL,Israel,TNK
+B,Makmat,MAKMAT,Israel,SUP
+B,Marder 1A2,MARDER 1A2,West Germany,VHC
+B,Marder 1A3,MARDER 1A3,West Germany,VHC
+B,Marinejeger,MARINEJEGER,Norway,REC
+B,MBT-70,MBT-70,United States,TNK
+B,Merkava 1 Pikud,MERKAVA I PIKUD,Israel,LOG
+B,Merkava I,MERKAVA I,Israel,TNK
+B,Merkava IIB,MERKAVA IIB,Israel,TNK
+B,Mi-1,Mi-1,China,REC
+B,Mi-24K,MI-24K,Soviet Union,REC
+B,Mi-24P,Mi-24P,Soviet Union,HEL
+B,Mi-24W,Mi-24W,Poland,HEL
+B,Mi-25,Mi-25,North Korea,HEL
+B,Mi-25 S-24,Mi-25 S-24,Czechoslavakia,HEL
+B,Mi-26,Mi-26,Soviet Union,LOG
+B,Mi-28,Mi-28,Soviet Union,HEL
+B,MiG-21Bis (USSR),MiG-21Bis,Soviet Union,PLA
+B,MiG-21MF (POL),MiG-21MF,Poland,PLA
+B,MiG-21ML (EGer),MiG-21ML,East Germany,PLA
+B,MiG-23ML (CSSR),MIG-23ML,Czechoslavakia,PLA
+B,MiG-25BM,MiG-25BM,Soviet Union,PLA
+B,MiG-25RBF,MiG-25RBF,East Germany,PLA
+B,MiG-27K,MiG-27K,Soviet Union,PLA
+B,MiG-29 9-12B,MIG-29 9-12B,North Korea,PLA
+B,MiG-29M,MiG-29M,Soviet Union,PLA
+B,Milan,MILAN,ANZAC,INF
+B,Milan 2,MILAN 2,United Kingdom,INF
+B,Mistral,MISTRAL,France,INF
+B,Morskaya Pekhota 90,MORSKAYA PEKHOTA '90,Soviet Union,INF
+B,Mot. Schützen 90,MOT.-SCHÜTZEN '90,East Germany,INF
+B,Motostrelki,MOTOSTRELKI,Soviet Union,INF
+B,Motostrelki '90,MOTOSTRELKI '90,Soviet Union,INF
+B,MT-LB Strela-10M,MT-LB STRELA-10M,Soviet Union,SUP
+B,MT-LB Strzala-10M,MT-LB STRZALA-10M,Poland,SUP
+B,Nana-Yon Shiki C,NANA-YON SHIKI C,Japan,TNK
+B,Nana-Yon Shiki E,NANA-YON SHIKI E,Japan,TNK
+B,Nana-Yon Shiki G,NANA-YON SHIKI G,Japan,TNK
+B,NASAMS,NASAMS,Norway,SUP
+B,Navy Seals,NAVY SEALS,United States,REC
+B,NEWA-SC,WZT-1 NEWA-SC,Poland,SUP
+B,NM106,NM106,Norway,SUP
+B,NM109,NM109,Norway,SUP
+B,Norforce,NORFORCE,ANZAC,REC
+B,OH-58C/S,OH-58C/S,United States,HEL
+B,OH-58D Kiowa Wr.,OH-58D KIOWA Wr.,United States,REC
+B,OH-6,OH-6,South Korea,REC
+B,Ondava,ONDAVA,Czechoslavakia,SUP
+B,Oppklaring,OPPKLARING,Norway,REC
+B,OSA-AKM,OSA-AKM,Czechoslavakia,SUP
+B,OT-62 Vydra-II,OT-62 VYDRA-II,Czechoslavakia,VHC
+B,OT-62A,OT-62A,Czechoslavakia,VHC
+B,PALR Fagot,PALR FAGOT,East Germany,INF
+B,PALR Konkurs,PALR KONKURS,East Germany,INF
+B,PALR Milan,PALR MILAN,West Germany,INF
+B,PALR Milan 2,PALR MILAN 2,West Germany,INF
+B,Pansarskytte,PANSARSKYTTE,Sweden,INF
+B,Pansarskytte '90,PANSARSKYTTE '90,Sweden,INF
+B,Panssarijääkäri,PANSSARIJÄÄKÄRI,Finland,INF
+B,Panzergrenadiere,PANZERGRENADIERE,West Germany,INF
+B,Paratroopers '90,PARATROOPERS '90,United Kingdom,INF
+B,Pereh,PEREH,Israel,VHC
+B,Peten,PETEN,Israel,HEL
+B,PGZ-95,PGZ-95,China,SUP
+B,PLRK S-10M,PLRK S-10M,Czechoslavakia,SUP
+B,PLRK Strela-3,PLRK STRELA-3,Czechoslavakia,INF
+B,PON'GAE-3,PON'GAE-3,North Korea,SUP
+B,PORS Fagot,PORS FAGOT,Yugoslavia,INF
+B,PPK Konkurs,PPK KONKURS,Poland,INF
+B,PSAM,PSAM,Japan,INF
+B,PstOhj 82M,PstOhj 82M,Finland,INF
+B,PTRS Konkurs,PTRS KONKURS,Czechoslavakia,INF
+B,PTUR Konkurs,PTUR KONKURS,Soviet Union,INF
+B,PTZ-89,PTZ-89,China,VHC
+B,Puma 330H Pirate,PUMA 330H PIRATE,France,HEL
+B,PVHKP 9A,PVHKP 9A,Sweden,HEL
+B,PzAufk Leopard 1A1,PzAufk LEOPARD 1A1,West Germany,REC
+B,PzBefWg Leopard 2,PzBefWg LEOPARD 2,West Germany,LOG
+B,PzH M109G,PzH M109G,West Germany,SUP
+B,PzH M110,PzH M110,West Germany,SUP
+B,PZRK Strela-3,PZRK STRELA-3,Soviet Union,INF
+B,Q-5D,Q-5D,China,PLA
+B,QW-1,QW-1,China,INF
+B,RA'AM,RA'AM,Israel,PLA
+B,Rannikkojääkäri '90,RANNIKKOJÄÄKÄRI '90,Finland,INF
+B,Raskassinkoryhmä,RASKASSINKORYHMÄ,Finland,INF
+B,RBS 70,RBS 70,Norway,INF
+B,RBS 70 Mk.2,RBS 70 Mk.2,Norway,INF
+B,RBS-70,RBS-70,ANZAC,INF
+B,Recce,RECCE,Canada,REC
+B,RL-4M Pracka,RL-4M PRACKA,Yugoslavia,SUP
+B,Rover RBS-90,ROVER RBS-90,Sweden,SUP
+B,RSPVO Strela-10,RSPVO STRELA-10,Yugoslavia,SUP
+B,Sapeurs,SAPEURS,France,INF
+B,SASR,SASR,ANZAC,INF
+B,Sayfan,SAYFAN,Israel,REC
+B,Senke,SENKE,Yugoslavia,REC
+B,SFL-Hb 2S19,SFL-Hb 2S19,East Germany,SUP
+B,Sh-60B Sea Hawk,SH-60B SEA HAWK,United States,HEL
+B,Shahak,SHAHAK,Israel,PLA
+B,Shenav II,SHENAV II,Israel,SUP
+B,Sholef,SHOLEF,Israel,SUP
+B,Silo,ŠILO,Yugoslavia,INF
+B,SKH M/109G,SKH M/109G,Denmark,SUP
+B,SO-155 NORA-B,SO-155 NORA-B,Yugoslavia,SUP
+B,Spadochroniarze,SPADOCHRONIARZE,Poland,INF
+B,Spat Bov 30,SPAT BOV 30,Yugoslavia,SUP
+B,Spat FOKA,SPAT FOKA,Yugoslavia,SUP
+B,Specialni Jednotky,SPECIÁLNÍ JEDNOTKY,Czechoslavakia,REC
+B,Spejderne,SPEJDERNE,Denmark,REC
+B,Spetsnaz VMF,SPETSNAZ VMF,Soviet Union,REC
+B,Spezialaufklärer,SPEZIALAUFKLÄRER,East Germany,REC
+B,SPG9-D,SPG9-D,Poland,INF
+B,SpPz Luchs,SpPz LUCHS,West Germany,REC
+B,SPW-40A,SPW-40A,East Germany,REC
+B,SPW-40P2,SPW-40P2,East Germany,REC
+B,SPW-50PK,SPW-50PK,East Germany,VHC
+B,SPW-80,SPW-80,East Germany,VHC
+B,Stinger,STINGER,Japan,INF
+B,Stinger,STINGER,Japan,INF
+B,Stoottroepen,STOOTTROEPEN,The Netherlands,INF
+B,Stristrv 103B,STRISTRV 103B,Sweden,LOG
+B,Strop 2,STROP 2,Czechoslavakia,SUP
+B,Strv 103B,STRV 103B,Sweden,TNK
+B,Strv 103C,STRV 103C,Sweden,TNK
+B,Strv 103D,STRV 103D,Sweden,TNK
+B,Sturmi,STURMI,Finland,VHC
+B,Su-100,SU-100,China,VHC
+B,Su-22M4 Seria 30,Su-22M4 Seria 30,Poland,PLA
+B,Su-22M4P (EGer),Su-22M4P,East Germany,PLA
+B,Su-22M4P (POL),Su-22M4P,Poland,PLA
+B,Su-24,Su-24,Soviet Union,PLA
+B,Su-25,Su-25,Soviet Union,PLA
+B,Su-25K (CSSR),Su-25K,Czechoslavakia,PLA
+B,Super Etendard SEM,SUPER ETENDARD SEM,France,PLA
+B,Super M60,SUPER M60,United States,TNK
+B,Super Puma,SUPER PUMA,Finland,HEL
+B,Susaek-Dae,SUSAEK-DAE,South Korea,REC
+B,SVLR M-87 Orkan,SVLR M-87 ORKAN,Yugoslavia,SUP
+B,Syoujyu-Buntai '90,SYOUJYU-BUNTAI '90,Japan,INF
+B,T-55A Izvidjac,T-55A IZVIDJAC,Yugoslavia,REC
+B,T-55AH Igman,T-55AH IGMAN,Yugoslavia,TNK
+B,T-64BM,T-64BM,Soviet Union,TNK
+B,T-64BV1,T-64BV1,Soviet Union,TNK
+B,T-72B Obr 1987,T-72B Obr 1987,Soviet Union,TNK
+B,T-72B Obr 1989,T-72B Obr 1989,Soviet Union,TNK
+B,T-72B1,T-72B1,Soviet Union,TNK
+B,T-72M1MOD,T-72M1MOD,Finland,TNK
+B,T-72M1PÄIV,T-72M1PÄIV,Finland,TNK
+B,T-72M2 Moderna,T-72M2 MODERNA,Czechoslavakia,TNK
+B,T-72S,T-72S,Czechoslavakia,TNK
+B,T-80B,T-80B,Soviet Union,TNK
+B,T-80U,T-80U,Soviet Union,TNK
+B,TÁNKÈ SHASHOU '85,TÁNKÈ SHASHOU '85,China,INF
+B,Tan-SAM Short Arrow,TAN-SAM SHORT ARROW,Japan,SUP
+B,Telak 91,TELAK 91,Finland,SUP
+B,Telakrh 66,TELAKRH 66,Finland,SUP
+B,TH-495,TH-495,Canada,VHC
+B,TIRAN-5 Blazer,TIRAN-5 BLAZER,Israel,REC
+B,Topas,TOPAS,Poland,VHC
+B,Tornado ECR,TORNADO ECR,West Germany,PLA
+B,Tornado F.3,TORNADO F.3,United Kingdom,PLA
+B,TPz Fuchs MILAN,TPz FUCHS MILAN,West Germany,VHC
+B,Tracked Rapier FSA,TRACKED RAPIER FSA,United Kingdom,SUP
+B,Tracked Rpaier FSA,TRACKED RAPIER FSA,ANZAC,SUP
+B,Tzanhanim '95,TZANHANIM '95,Israel,INF
+B,Uh-14,UH-14,The Netherlands,HEL
+B,US Marines '90,US MARINES '90,United States,INF
+B,VBL Mistral,VBL MISTRAL,France,REC
+B,VDV,VDV,Soviet Union,INF
+B,Vickers Mk.11,VICKERS Mk.11,ANZAC,VHC
+B,Vildkat,VILDKAT,Denmark,REC
+B,VLRA Mistral,VLRA MISTRAL,France,SUP
+B,VPM 120,VPM 120,France,SUP
+B,Vysadkari,VÝSADKÁRI,Czechoslavakia,INF
+B,W-3T Sokol,W-3T SOKÓL,Poland,HEL
+B,W-3U Slamandra,W-3U SALAMANDRA,Poland,REC
+B,Wolverine,WOLVERINE,Canada,SUP
+B,WZ-550,WZ-550,China,VHC
+B,XA-180 Musti,XA-180 MUSTI,Finland,VHC
+B,XA-185 KRKK,XA-185 KRKK,Finland,VHC
+B,XA-186NO,XA-186NO,Norway,VHC
+B,YP-408 C&V,YP-408 C&V,The Netherlands,REC
+B,YPR-765-25,YPR-765-25,The Netherlands,VHC
+B,Yuckjeondae '90,YUCKJEONDAE '90,North Korea,INF
+B,Z-9A TY-90,Z-9A TY-90,China,HEL
+B,ZDF-89,ZDF-89,China,VHC
+B,Zeniste,ŽENISTÉ,Czechoslavakia,INF
+B,Zhanshi 85,ZHÀNSHÌ '85,China,INF
+B,ZSU-23-4 Shilka,ZSU-23-4 SHILKA,North Korea,SUP
+B,ZTQ-62,ZTQ-62,China,REC
+B,ZTQ-62-I,ZTQ-62-I,China,REC
+B,ZTS-63-II,ZTS-63-II,China,TNK
+B,ZTZ-85-III,ZTZ-85-III,China,TNK
+B,Zwiadowcy,ZWIADOWCY,Poland,REC
+B,ZZC-56,ZZC-56,China,REC
+B,40pts Supply Vehicles,40pts Supply Vehicles,MISC,MISC
+B,25pts Lynx,25pts Lynx,MISC,MISC
+C,2S23 Nona-Svk,2S23 NONA-SVK,Soviet Union,SUP
+C,2S3 Akatsiya,2S3 AKATSIYA,Soviet Union,SUP
+C,2S9 Nona,2S9 NONA,Soviet Union,SUP
+C,75 MSSR,75 MSSR,Japan,SUP
+C,81 MSP,81 MSP,Japan,SUP
+C,A-4M Skyhawk II,A-4M SKYHAWK II,United States,PLA
+C,AH-1S Cobra,AH-1S COBRA,United States,HEL
+C,AH-6C Little Bird,AH-6C LITTLE BIRD,United States,HEL
+C,AJ 37 Viggen,AJ 37 VIGGEN,Sweden,PLA
+C,AML 90,AML 90,France,REC
+C,AMX AuF1,AMX AuF1,France,SUP
+C,AMX/HOT,AMX/HOT,France,VHC
+C,AMX-10P/Milan,AMX-10P/MILAN,France,VHC
+C,AMX-13 Oeil Noir,AMX-13 OEIL NOIR,France,SUP
+C,AMX-30 Roland,AMX-30 ROLAND,France,SUP
+C,AMX-30B CNE,AMX-30B CNE,France,LOG
+C,AMX-30B2,AMX-30B2,France,TNK
+C,AMX-30B2 Brennus,AMX-30B2 BRENNUS,France,TNK
+C,AMX-32,AMX-32,France,TNK
+C,AMX-40,AMX-40,France,TNK
+C,Anafa,ANAFA,Israel,HEL
+C,AS.350,AS.350,ANZAC,REC
+C,ASLAV-25 FSV,ASLAV-25 FSV,ANZAC,VHC
+C,ASU-85M,ASU-85M,Soviet Union,VHC
+C,AufklFz UAZ KPV,AufklFz UAZ KPV,East Germany,REC
+C,AV-8A Harrier,AV-8A HARRIER,United States,PLA
+C,Avia 28,AVIA 28,Finland,PLA
+C,Ayit,AYIT,Israel,PLA
+C,B-5,B-5,North Korea,PLA
+C,BGS,BGS,West Germany,REC
+C,Bison 81mm,BISON 81MM,Canada,SUP
+C,BJ212 HJ-8,BJ212 HJ-8,China,VHC
+C,BMD-1K,BMD-1K,Soviet Union,LOG
+C,BMD-1P,BMD-1P,Soviet Union,VHC
+C,BMD2-K,BMD2-K,Soviet Union,LOG
+C,BMP-1P,BMP-1P,Soviet Union,VHC
+C,BMP-2,BMP-2,Soviet Union,VHC
+C,BMP-2 (USSR),BMP-2,Soviet Union,VHC
+C,BMP-2D,BMP-2D,Soviet Union,VHC
+C,BMP-685,BMP-685,Soviet Union,TNK
+C,Bo 105P/PAH-1,Bo 105P/PAH-1,West Germany,HEL
+C,Bo-105 SNEB,Bo-105 SNEB,The Netherlands,HEL
+C,BRDM-2 Konkurs-M,BRDM-2 KONKURS-M,Soviet Union,VHC
+C,BRDM-2 Strela-1,BRDM-2 STRELA-1,North Korea,SUP
+C,BRDM-2 Strela-1M,BRDM-2 STRELA-1M,Soviet Union,SUP
+C,BRDM-2 Strzala-1M,BRDM-2 STRZALA-1M,Poland,SUP
+C,BTR-70,BTR-70,Soviet Union,VHC
+C,BTR-RD Robot,BTR-RD ROBOT,Soviet Union,VHC
+C,BVP-1P,BVP-1P,Czechoslavakia,VHC
+C,BVP-2,BVP-2,Czechoslavakia,VHC
+C,BWP-2,BWP-2,Poland,VHC
+C,BWP-2D,BWP-2D,Poland,VHC
+C,BY5020TSL,BY5020TSL,China,LOG
+C,Canadian Airborne,CANADIAN AIRBORNE,Canada,INF
+C,Centurion 84mm,CENTURION 84mm,Denmark,TNK
+C,Centurion Marksman,CENTURION MARKSMAN,Canada,SUP
+C,Centurion Mk.5,CENTURION Mk.5,Canada,TNK
+C,Centurion Mk5/1,CENTURION MK5/1,ANZAC,TNK
+C,CF-101B Voodoo,CF-101B VOODOO,Canada,PLA
+C,CF-104 (DEN),CF-104,Denmark,PLA
+C,CF-104 Starfighter,CF-104 STARFIGHTER,Canada,PLA
+C,CF-116 Freedom Fighter,CF-116 FREEDOM FIGHTER,Canada,PLA
+C,CH-135 Gunship,CH-135 GUNSHIP,Canada,HEL
+C,CH-46 Phrog,CH-46 PHROG,United States,HEL
+C,Challenger 1 Mk.1,CHALLENGER 1 Mk.1,United Kingdom,TNK
+C,Challenger 1 Mk.2,CHALLENGER 1 Mk.2,United Kingdom,TNK
+C,Challenger Marksman,CHALLENGER MARKSMAN,United Kingdom,SUP
+C,Chieftain Marksman,CHIEFTAIN MARKSMAN,United Kingdom,SUP
+C,Chieftain Mk.10,CHIEFTAIN Mk.10,United Kingdom,TNK
+C,Chieftain Mk.11,CHIEFTAIN Mk.11,United Kingdom,TNK
+C,Chieftain Mk.5,CHIEFTAIN Mk.5,United Kingdom,TNK
+C,Chimera,CHIMERA,Canada,VHC
+C,CH'ONMA-HO CV,CH'ONMA-HO CV,North Korea,LOG
+C,CH'ONMA-HO II,CH'ONMA-HO II,North Korea,TNK
+C,CH'ONMA-HO IV,CH'ONMA-HO IV,North Korea,TNK
+C,CMD Leopard AS1,CMD LEOPARD AS1,ANZAC,LOG
+C,CMD Leopard C1,CMD LEOPARD C1,Canada,LOG
+C,CMD M60A1,CMD M60A1,United States,LOG
+C,Cougar Recon,COUGAR RECON,Canada,REC
+C,Coyote,COYOTE,Canada,REC
+C,Dana,DANA,Czechoslavakia,SUP
+C,Delta Force,DELTA FORCE,United States,INF
+C,Diggers '90,DIGGERS '90,ANZAC,INF
+C,Drakon,DRAKON,Israel,SUP
+C,EPBV 3022,EPBV 3022,Sweden,REC
+C,ERYX,ERYX,Canada,INF
+C,F/A-18A Hornet (ANZ),F/A-18A HORNET,ANZAC,PLA
+C,F/A-18A Hornet (US),F/A-18A HORNET,United States,PLA
+C,F-100D,F-100D,Denmark,PLA
+C,F-104G (NL),F-104G,The Netherlands,PLA
+C,F-104G Starfighter (NOR),F-104G STARFIGHTER,Norway,PLA
+C,F-15J,F-15J,Japan,PLA
+C,F-16A Block 1,F-16A BLOCK 1,The Netherlands,PLA
+C,F-16A Block 10,F-16A BLOCK 10,The Netherlands,PLA
+C,F-16A Block 5 (NL),F-16A BLOCK 5,The Netherlands,PLA
+C,F-16C Fighting Falcon,F-16C FIGHTING FALCON,United States,PLA
+C,F-16C Peace Bridge,F-16C PEACE BRIDGE,South Korea,PLA
+C,F-4EJ,F-4EJ,Japan,PLA
+C,F-4F,F-4F,West Germany,PLA
+C,F-4G Wild Weasel V,F-4G WILD WEASEL V,United States,PLA
+C,F-5A Freedom Fighter,F-5A FREEDOM FIGHTER,Norway,PLA
+C,F-5B,F-5B,North Korea,PLA
+C,F-7B,F-7B,North Korea,PLA
+C,F-84F,F-84F,The Netherlands,PLA
+C,F-86F Sabre,F-86F SABRE,South Korea,PLA
+C,F-8E(FN) Crusader,F-8E(FN) CRUSADER,France,PLA
+C,FÃ¼Pz BMP-2(K),FüPz BMP-2(K),East Germany,LOG
+C,FÃ¼Pz T-72(K1),FüPz T-72(K1),East Germany,LOG
+C,Fallskjermjeger,FALLSKJERMJEGER,Norway,INF
+C,F-4EJ KAI,F-4EJ KAI,Japan,PLA
+C,FFC Centurion,FFC CENTURION,Denmark,LOG
+C,FKP,FKP,Denmark,INF
+C,Fla-Kom Igla-1,Fla-Kom IGLA-1,East Germany,INF
+C,Fla-Kom KUB-M,Fla-Kom KUB-M,East Germany,SUP
+C,Fla-Kom Strela-1,Fla-Kom STRELA-1,East Germany,SUP
+C,FlammPz TO-55,FlammPz TO-55,East Germany,VHC
+C,Fla-SFL 23/4M,Fla-SFL 23/4M,East Germany,SUP
+C,Fla-SFL 23/4W1,Fla-SFL 23/4W1,East Germany,SUP
+C,Fusiliers,FUSILIERS,United Kingdom,INF
+C,FV101 Scorpion,FV101 SCORPION,United Kingdom,REC
+C,FV105 Sultan,FV105 SULTAN,United Kingdom,LOG
+C,FV107 Scimitar,FV107 SCIMITAR,United Kingdom,REC
+C,FV432 Rarden,FV432 RARDEN,United Kingdom,VHC
+C,FV432(M),FV432(M),United Kingdom,SUP
+C,FV510 Warrior,FV510 WARRIOR,United Kingdom,VHC
+C,FV510 Warrior 90,FV510 WARRIOR 90,United Kingdom,VHC
+C,FV510 Warrior Milan,FV510 WARRIOR MILAN,United Kingdom,VHC
+C,FV511 Warrior,FV511 WARRIOR,United Kingdom,LOG
+C,FV712 Ferret,FV712 FERRET,United Kingdom,REC
+C,FV721 Fox,FV721 FOX,United Kingdom,REC
+C,Gazelle AH.1,GAZELLE AH.1,United Kingdom,REC
+C,Gazelle AH.1 SNEB,GAZELLE AH.1 SNEB,United Kingdom,REC
+C,Girrafe I-TOW,GIRRAFE I-TOW,Israel,VHC
+C,Givati,GIVATI,Israel,INF
+C,GMC M450,GMC M450,Denmark,SUP
+C,Gongbobyong,GONGBOBYONG,North Korea,INF
+C,Grenzer,GRENZER,East Germany,REC
+C,Guntank,GUNTANK,Japan,SUP
+C,Harrier GR.3,HARRIER GR.3,United Kingdom,PLA
+C,Harrier GR.5,HARRIER GR.5,United Kingdom,PLA
+C,Hayate,HAYATE,Japan,LOG
+C,Heimatschützen,HEIMATSCHÜTZEN,West Germany,INF
+C,Hibneryt ZU-23-2,HIBNERYT ZU-23-2,Poland,SUP
+C,Hibneryt ZUR-23-2S,HIBNERYT ZUR-23-2S,Poland,SUP
+C,HN-42M Gama,HN-42M GAMA,Yugoslavia,HEL
+C,HVMS,HVMS,Israel,REC
+C,IBV M-80AI,IBV M-80AI,Yugoslavia,REC
+C,IKV 103,IKV 103,Sweden,VHC
+C,Ildstottegruppe,ILDSTOTTEGRUPPE,Denmark,INF
+C,Iltis Milan 2,ILTIS MILAN 2,West Germany,VHC
+C,ITO 79,ITO 79,Finland,SUP
+C,J 35D Draken,J 35D DRAKEN,Sweden,PLA
+C,J 35F Draken,J 35F DRAKEN,Sweden,PLA
+C,J 35FS,J 35FS,Finland,PLA
+C,J 35S,J 35S,Finland,PLA
+C,J-21 Jastreb,J-21 JASTREB,Yugoslavia,PLA
+C,J 35J Draken,J 35J DRAKEN,Sweden,PLA
+C,J-7C,J-7C,China,PLA
+C,J-7II,J-7II,China,PLA
+C,J-7IIM,J-7IIM,China,PLA
+C,J-8IIB,J-8IIB,China,PLA
+C,Jäger,JÄGER,West Germany,INF
+C,Jaguar 1,JAGUAR 1,West Germany,VHC
+C,Jaguar 2,JAGUAR 2,West Germany,VHC
+C,Jet Ranger,JET RANGER,Finland,REC
+C,Jiksa-Hwagi-Ban,JIKSA-HWAGI-BAN,South Korea,INF
+C,K113 I-TOW,K113 I-TOW,South Korea,VHC
+C,K113 TOW-2,K113 TOW-2,South Korea,VHC
+C,K1A1,K1A1,South Korea,TNK
+C,K281,K281,South Korea,SUP
+C,Kaartinjääkäri,KAARTINJÄÄKÄRI,Finland,INF
+C,KAFV 40/50,KAFV 40/50,South Korea,VHC
+C,KAFV 90,KAFV 90,South Korea,REC
+C,Kairyou Hawk,KAIRYOU HAWK,Japan,SUP
+C,KF-5E Jegong-Ho,KF-5E JEGONG-HO,South Korea,PLA
+C,Kfir C.2,KFIR C.2,Israel,PLA
+C,KM113A1 I-TOW,KM113A1 I-TOW,South Korea,VHC
+C,KM163,KM163,South Korea,SUP
+C,Koksan,KOKSAN,North Korea,SUP
+C,Komandosi,KOMANDOSI,Poland,INF
+C,KPz 70 Keiler,KPz 70 KEILER,West Germany,TNK
+C,KPz T-55A,KPz T-55A,East Germany,TNK
+C,KPz T-72,KPz T-72,East Germany,TNK
+C,KPz T-72M,KPz T-72M,East Germany,TNK
+C,KUB-M,KUB-M,Czechoslavakia,SUP
+C,Kutei,KUTEI,Japan,INF
+C,L-12,L-12,Yugoslavia,PLA
+C,L-29R Delfin,L-29R DELFIN,Czechoslavakia,PLA
+C,Laish,LAISH,Israel,SUP
+C,LAR-160,LAR-160,Israel,SUP
+C,Laro TOW-2,LARO TOW-2,Denmark,VHC
+C,LAV-AT,LAV-AT,United States,VHC
+C,LAV-III TUA,LAV-III TUA,Canada,VHC
+C,LAV-M,LAV-M,United States,SUP
+C,Legion,LEGION,France,INF
+C,Leichte Schützen,LEICHTE SCHÜTZEN,East Germany,INF
+C,Leopard 1 NL,LEOPARD 1 NL,The Netherlands,TNK
+C,Leopard 1A3-DK,LEOPARD 1A3-DK,Denmark,TNK
+C,Leopard 1A5,LEOPARD 1A5,West Germany,TNK
+C,Leopard 1 NL CO,LEOPARD 1 NL CO,The Netherlands,LOG
+C,Leopard 1NO,LEOPARD 1NO,Norway,TNK
+C,Leopard 1-V,LEOPARD 1-V,The Netherlands,TNK
+C,Leopard 2,LEOPARD 2,West Germany,TNK
+C,Leopard AS1,LEOPARD AS1,ANZAC,TNK
+C,LHV,LHV,Norway,INF
+C,Li Jian '90,LÌ JIÀN '90,China,INF
+C,Lim-6Bis,Lim-6Bis,Poland,PLA
+C,LO-1800 Fasta-4,LO-1800 FASTA-4,East Germany,SUP
+C,Lynx AH.7 TOW 2,LYNX AH.7 TOW 2,United Kingdom,HEL
+C,M/113A1 TOW 2,M/113A1 TOW 2,Denmark,VHC
+C,M/125,M/125,Denmark,SUP
+C,M/727 Hawk,M/727 HAWK,Denmark,SUP
+C,M/727 I-Hawk,M/727 I-HAWK,Denmark,SUP
+C,M1025 Humvee Mk.19,M1025 HUMVEE Mk.19,United States,REC
+C,M1097 Avenger,M1097 AVENGER,United States,SUP
+C,M-1107 Drug,M-1107 DRUG,Yugoslavia,VHC
+C,M-1107 MKSk,M-1107 MKŠk,Yugoslavia,LOG
+C,M113 TUA,M113 TUA,Canada,VHC
+C,M113A1 MRV,M113A1 MRV,ANZAC,REC
+C,M114A2,M114A2,United States,REC
+C,M125,M125,Canada,SUP
+C,M125A1,M125A1,ANZAC,SUP
+C,M125A1,M125A1,ANZAC,SUP
+C,M163 Vulcan,M163 VULCAN,United States,SUP
+C,M18,M18,South Korea,VHC
+C,M1992,M1992,North Korea,REC
+C,M2 Bradley IFV,M2 BRADLEY IFV,United States,VHC
+C,M270,M270,Norway,SUP
+C,M270 MLRS,M270 MLRS,United Kingdom,SUP
+C,M3 Bradley CFV,M3 BRADLEY CFV,United States,REC
+C,M41 DK1,M41 DK1,Denmark,REC
+C,M48A1 Chaparral,M48A1 CHAPARRAL,United States,SUP
+C,M48A5K WRSA,M48A5K WRSA,South Korea,TNK
+C,M50A1 Ontos,M50A1 ONTOS,United States,VHC
+C,M51 Isherman,M51 ISHERMAN,Israel,VHC
+C,M551 ACAV,M551 ACAV,United States,REC
+C,M551A1 Sheridan,M551A1 SHERIDAN,United States,TNK
+C,M577,M577,Canada,LOG
+C,M577 CPC,M577 CPC,United States,LOG
+C,M577 KPV,M577 KPV,Norway,LOG
+C,M577A1,M577A1,ANZAC,LOG
+C,M577G,M577G,West Germany,LOG
+C,M60A1 ERA,M60A1 ERA,United States,TNK
+C,M60A2E1 Starship,M60A2E1 STARSHIP,United States,TNK
+C,M60A2E2 Starship,M60A2E2 STARSHIP,United States,TNK
+C,M60A3 Patton,M60A3 PATTON,United States,TNK
+C,M67A1 Zippo,M67A1 ZIPPO,United States,VHC
+C,M727 I-Hawk,M727 I-HAWK,United States,SUP
+C,M727 I-Hawk,M727 I-HAWK,United States,SUP
+C,M727 I-Hawk,M727 I-HAWK,United States,SUP
+C,M-84,M-84,Yugoslavia,TNK
+C,M901 ITV,M901 ITV,United States,VHC
+C,M966 Humvee TOW-2,M966 HUMVEE TOW-2,United States,VHC
+C,Mag'ach 6,MAG'ACH 6,Israel,TNK
+C,Marder 1A1,MARDER 1A1,West Germany,VHC
+C,Marder VTS1,MARDER VTS1,West Germany,VHC
+C,MARS,MARS,West Germany,SUP
+C,MB-339CB,MB-339CB,ANZAC,PLA
+C,MD 500D AGS-17,MD 500D AGS-17,North Korea,HEL
+C,MD 500 I-TOW,MD 500 I-TOW,South Korea,HEL
+C,MD 500D,MD 500D,North Korea,REC
+C,MFRW BM-27,MFRW BM-27,East Germany,SUP
+C,MFRW RM-70,MFRW RM-70,East Germany,SUP
+C,Mi-24V,Mi-24V,Soviet Union,HEL
+C,Mi-2Ro,Mi-2Ro,Poland,REC
+C,Mi-8P,MI-8P,Finland,HEL
+C,Mi-8TV,Mi-8TV,Soviet Union,HEL
+C,MiG-21Bis (CSSR),MIG-21Bis,Czechoslavakia,PLA
+C,MiG-21Bis (POL),MiG-21Bis,Poland,PLA
+C,MiG-21F-13,MiG-21F-13,Finland,PLA
+C,MiG-21M,MiG-21M,East Germany,PLA
+C,MiG-21SMT,MiG-21SMT,Soviet Union,PLA
+C,MiG-23BN (CSSR),MiG-23BN,Czechoslavakia,PLA
+C,MiG-23BN (EGer),MiG-23BN,East Germany,PLA
+C,MiG-23MF,MiG-23MF,Poland,PLA
+C,MiG-23ML (EGer),MiG-23ML,East Germany,PLA
+C,MiG-23ML (NK),MiG-23ML,North Korea,PLA
+C,MiG-23ML (USSR),MiG-23ML,Soviet Union,PLA
+C,MiG-23MLD,MiG-23MLD,Soviet Union,PLA
+C,MiG-25RBT,MiG-25RBT,Soviet Union,PLA
+C,MiG-27,MiG-27,Soviet Union,PLA
+C,MiG-27M,MiG-27M,Soviet Union,PLA
+C,MiG-29 9-13S (EGer),MiG-29 9-13S,East Germany,PLA
+C,MiG-29S,MiG-29S,Soviet Union,PLA
+C,MiG-31M,MiG-31M,Soviet Union,PLA
+C,Miluim,MILUIM,Israel,INF
+C,Mirage 5F,MIRAGE 5F,France,PLA
+C,Mirage F1C,MIRAGE F1C,France,PLA
+C,Mirage F1CT,MIRAGE F1CT,France,PLA
+C,Mirage IIIC,MIRAGE IIIC,France,PLA
+C,Mitsubishi Chu-Mat,MITSUBISHI CHU-MAT,Japan,VHC
+C,Mönkijä,MÖNKIJÄ,Finland,REC
+C,Mornaricka Pes,MORNARICKA PEŠ.,Yugoslavia,INF
+C,Morskaya Pekhota,MORSKAYA PEKHOTA,Soviet Union,INF
+C,MT-LB PODNOS,MT-LB PODNOS,Soviet Union,SUP
+C,MT-LB Shturm-S,MT-LB SHTURM-S,Soviet Union,VHC
+C,MT-LB Vasilek,MT-LB VASILEK,Soviet Union,SUP
+C,Mugaf,MUGAF,Israel,LOG
+C,Nagmachon,NAGMACHON,Israel,VHC
+C,Nana-Yon Shiki A,NANA-YON SHIKI A,Japan,TNK
+C,Nesher A,NESHER A,Israel,PLA
+C,Netz,NETZ,Israel,PLA
+C,NF-5A,NF-5A,The Netherlands,PLA
+C,NF-5B,NF-5B,The Netherlands,PLA
+C,Niebieskie Berety,NIEBIESKIE BERETY,Poland,INF
+C,Niebieskie Berety '90,NIEBIESKIE BERETY '90,Poland,INF
+C,NJ-22 Orao,NJ-22 ORAO,Yugoslavia,PLA
+C,M109A3GN,M109A3GN,Norway,SUP
+C,NM125,NM125,Norway,SUP
+C,NM195,NM195,Norway,SUP
+C,NM45,NM45,Norway,SUP
+C,NZSAS,NZSAS,ANZAC,REC
+C,OH-58D Kiowa,OH-58D KIOWA,United States,REC
+C,OT TAB-71,OT TAB-71,Yugoslavia,VHC
+C,OT-62 Vydra-I,OT-62 VYDRA-I,Czechoslavakia,VHC
+C,OT-64C,OT-64C,Czechoslavakia,VHC
+C,OT-810D,OT-810D,Czechoslavakia,VHC
+C,Padobranci,PADOBRANCI,Yugoslavia,INF
+C,Pathfinders,PATHFINDERS,Canada,REC
+C,PBV 302A,PBV 302A,Sweden,VHC
+C,PGZ-88,PGZ-88,China,SUP
+C,Piechota Zmech.,PIECHOTA ZMECH.,Poland,INF
+C,Pioneers,PIONEERS,Canada,INF
+C,PLRK S-1M2,PLRK S-1M2,Czechoslavakia,SUP
+C,PON'GAE-2,PON'GAE-2,North Korea,SUP
+C,PT-76,PT-76,North Korea,REC
+C,PT-76B,PT-76B,Soviet Union,REC
+C,PT-76B DshK,PT-76B DshK,Poland,REC
+C,PT-76B Tiedpsv,PT-76B Tiedpsv,Finland,REC
+C,PTZ-59,PTZ-59,China,VHC
+C,Puma 330H,PUMA 330H,France,HEL
+C,Puma HC.1,PUMA HC.1,United Kingdom,HEL
+C,PzBefWg Leopard 1,PzBefWg LEOPARD 1,West Germany,LOG
+C,PzH M109A3GA1,PzH M109A3GA1,West Germany,SUP
+C,Q-5I,Q-5I,China,PLA
+C,Q-5IA,Q-5IA,China,PLA
+C,RAM AT,RAM AT,Israel,REC
+C,RAM TCM,RAM TCM,Israel,REC
+C,Rannikkojääkäri,RANNIKKOJÄÄKÄRI,Finland,INF
+C,RBS 67 Hawk,RBS 67 HAWK,Sweden,SUP
+C,RIMa,RIMa,France,INF
+C,RM-70,RM-70,Poland,SUP
+C,Roku-Ichi Shiki,ROKU-ICHI SHIKI,Japan,TNK
+C,Romach ERFB,ROMACH ERFB,Israel,SUP
+C,Rover RBS-70,ROVER RBS-70,Sweden,SUP
+C,Rover Wombat,ROVER WOMBAT,ANZAC,VHC
+C,Royal Marines '90,ROYAL MARINES '90,United Kingdom,INF
+C,RSPVO KUB-M,RSPVO KUB-M,Yugoslavia,SUP
+C,RSPVO Strela-1,RSPVO STRELA-1,Yugoslavia,SUP
+C,RZP Kub-M,RZP KUB-M,Poland,SUP
+C,SAS,SAS,United Kingdom,INF
+C,SchwPz PT-76B,SchwPz PT-76B,East Germany,REC
+C,SEA Harrier FRS.1,SEA HARRIER FRS.1,United Kingdom,PLA
+C,Sea Harrier FA.2,SEA HARRIER FA.2,United Kingdom,PLA
+C,Sergei,SERGEI,Finland,SUP
+C,Sergei MOD,SERGEI MOD,Finland,SUP
+C,Seung-Gong-Po,SEUNG-GONG-PO,South Korea,VHC
+C,Shenav,SHENAV,Israel,SUP
+C,SKH M/109A3,SKH M/109A3,Denmark,SUP
+C,Skot-2AM,SKOT-2AM,Poland,VHC
+C,SM-82 M-60PM,SM-82 M-60PM,Yugoslavia,SUP
+C,SO-105 Prist,SO-105 PRIST,Yugoslavia,SUP
+C,SO-90 Dzekson,SO-90 DŽEKSON,Yugoslavia,VHC
+C,Sopel,SOPEL,Poland,SUP
+C,Spadochroniarze '90,SPADOCHRONIARZE '90,Poland,INF
+C,Spetsnaz,SPETSNAZ,Soviet Union,INF
+C,SpPz Luchs A1,SpPz LUCHS A1,West Germany,REC
+C,SpPz T-55,SpPz T-55,East Germany,REC
+C,SPW-70,SPW-70,East Germany,VHC
+C,SPz 11-2 Kurz,SPz 11-2 KURZ,West Germany,REC
+C,SPz BMP-2/c,SPz BMP-2/c,East Germany,VHC
+C,Stormpionjärer,STORMPIONJÄRER,Sweden,INF
+C,Strela 2M/A,STRELA 2M/A,Yugoslavia,INF
+C,Stripbv 3021,STRIPBV 3021,Sweden,LOG
+C,Strv 105,STRV 105,Sweden,TNK
+C,Su-22M4 (CSSR),Su-22M4,Czechoslavakia,PLA
+C,Su-22M4 (EGer),Su-22M4,East Germany,PLA
+C,Su-22M4 (POL),Su-22M4,Poland,PLA
+C,Su-24M,Su-24M,Soviet Union,PLA
+C,Su-25K,SU-25K,North Korea,PLA
+C,Su-27S,Su-27S,Soviet Union,PLA
+C,Su-27SK,SU-27SK,China,PLA
+C,Su-76M,Su-76M,North Korea,VHC
+C,Su-7B (CSSR),Su-7B,Czechoslavakia,PLA
+C,Su-7BKL,Su-7BKL,Poland,PLA
+C,F-104J Ryu,F-104J RYU,Japan,PLA
+C,Su-7BMK,SU-7BMK,North Korea,PLA
+C,T-55,T-55,Poland,REC
+C,T-55AI Igman,T-55AI IGMAN,Yugoslavia,TNK
+C,T-55AM2 Dyna-1,T-55AM2 DYNA-1,Czechoslavakia,TNK
+C,T-55AM2 Merida,T-55AM2 MERIDA,Poland,TNK
+C,T-55AMV,T-55AMV,Soviet Union,TNK
+C,T-55M Matti,T-55M MATTI,Finland,TNK
+C,T-62D,T-62D,North Korea,TNK
+C,T-62M,T-62M,Soviet Union,TNK
+C,T-62M1,T-62M1,Soviet Union,TNK
+C,T-62MV-1,T-62MV-1,Soviet Union,TNK
+C,T-64A,T-64A,Soviet Union,TNK
+C,T-64B,T-64B,Soviet Union,TNK
+C,T-72 KOPA,T-72 KOPA,Finland,LOG
+C,T-72K1,T-72K1,Soviet Union,LOG
+C,T-72M1,T-72M1,Finland,TNK
+C,T-72M1D,T-72M1D,Poland,LOG
+C,T-72M1K,T-72M1K,Czechoslavakia,LOG
+C,T-80A,T-80A,Soviet Union,TNK
+C,T-80BV,T-80BV,Soviet Union,TNK
+C,Telak 84,TELAK 84,Finland,SUP
+C,Telakrh 71,TELAKRH 71,Finland,SUP
+C,Terra Musti,TERRA MUSTI,Finland,VHC
+C,Territorials,TERRITORIALS,United Kingdom,INF
+C,TO-62,TO-62,Soviet Union,VHC
+C,Tokchon 152mm,TOKCHON 152mm,North Korea,SUP
+C,Tornado GR.1,TORNADO GR.1,United Kingdom,PLA
+C,Tornado IDS,TORNADO IDS,West Germany,PLA
+C,Tracked Rapier,TRACKED RAPIER,United Kingdom,SUP
+C,Tracked Rapier,TRACKED RAPIER,United Kingdom,SUP
+C,TrTrsp CH-53G,TrTrsp CH-53G,West Germany,HEL
+C,Type 59,Type 59,North Korea,TNK
+C,Type 63,TYPE 63,North Korea,REC
+C,UAZ-469 Konkurs,UAZ-469 KONKURS,Soviet Union,VHC
+C,UAZ-469 Konkurs-M,UAZ-469 KONKURS-M,Soviet Union,VHC
+C,UDT/SEAL,UDT/SEAL,South Korea,INF
+C,UH-1C Heavy Hog,UH-1C HEAVY HOG,United States,HEL
+C,UH-1C Hog,UH-1C HOG,United States,HEL
+C,URAL ZU-23-2,URAL ZU-23-2,Soviet Union,SUP
+C,V-150 20mm,V-150 20mm,United States,REC
+C,V-150 90mm,V-150 90mm,United States,VHC
+C,VAB Mephisto,VAB MEPHISTO,France,VHC
+C,VAB VDAA,VAB VDAA,France,SUP
+C,VEAK 40,VEAK 40,Sweden,SUP
+C,VTT-323,VTT-323,North Korea,VHC
+C,VTT-323 82mm,VTT-323 82mm,North Korea,SUP
+C,VTT-323 Igla,VTT-323 IGLA,North Korea,SUP
+C,Vysadkari 90,VÝSADKÁRI '90,Czechoslavakia,INF
+C,Wiesel 1 Mk20,WIESEL 1 MK20,West Germany,VHC
+C,wz.77 Dana,wz.77 DANA,Poland,SUP
+C,XA-180 Pstpsajon,XA-180 Pstpsajon,Finland,VHC
+C,XA-185 Pstpsajon,XA-185 Pstpsajon,Finland,VHC
+C,YP-104,YP-104,The Netherlands,REC
+C,YP-408 PWAT,YP-408 PWAT,The Netherlands,VHC
+C,YP-408 PWCO,YP-408 PWCO,The Netherlands,LOG
+C,YP-408 PWI,YP-408 PWI,The Netherlands,VHC
+C,YP-408 PW-MT,YP-408 PW-MT,The Netherlands,SUP
+C,YPR-765 PRAT,YPR-765 PRAT,The Netherlands,VHC
+C,YPR-765 PRCO-C,YPR-765 PRCO-C,The Netherlands,LOG
+C,YW-304,YW-304,China,SUP
+C,YW701,YW701,North Korea,LOG
+C,Z-9A HJ-8,Z-9A HJ-8,China,HEL
+C,Zaloznici,ZÁLOŽNÍCI,Czechoslavakia,INF
+C,ZSU-23-4 Afganskiy,ZSU-23-4 AFGANSKIY,Soviet Union,VHC
+C,ZSU-23-4MZ Biryusa,ZSU-23-4MZ BIRYUSA,Soviet Union,SUP
+C,ZSU-23-4V1 Shilka,ZSU-23-4V1 SHILKA,Soviet Union,SUP
+C,ZSU-23-4V1 Szylka,ZSU-23-4V1 SZYLKA,Poland,SUP
+C,ZTZ-59-I,ZTZ-59-I,China,TNK
+C,ZTZ-59-IIA,ZTZ-59-IIA,China,TNK
+C,ZTZ-80,ZTZ-80,China,TNK
+C,ZTZ-85-II,ZTZ-85-II,China,TNK
+C,ZTZ-85-IIA,ZTZ-85-IIA,China,TNK
+C,ZTZ-88A,ZTZ-88A,China,TNK
+C,ZTZ-88B,ZTZ-88B,China,TNK
+C,ZZZ-59-I,ZZZ-59-I,China,LOG
+C,ZZZ-701,ZZZ-701,China,LOG
+C,10pts 1FAV MG wheeled transports,10pts 1FAV MG wheeled transports,MISC,MISC
+C,15ps supply vehicles,15ps supply vehicles,MISC,MISC
+C,25pts MG Helos,25pts MG Helos,MISC,MISC
+C,25pts Mi-8s,25pts Mi-8s,MISC,MISC
+C,5pts 1FAV 1/2MG transports,5pts 1FAV 1/2MG transports,MISC,MISC
+C,75pts Supply Helo,75pts Supply Helo,MISC,MISC
+D,105 SP,105 SP,Japan,SUP
+D,155 SP,155 SP,Japan,SUP
+D,2S1 Gozdzik,2S1 GOZDZIK,Poland,SUP
+D,2S1 Gvozdika,2S1 GVOZDIKA,Soviet Union,SUP
+D,2S1 KARAFIÁT,2S1 KARAFIÁT,Czechoslavakia,SUP
+D,2S15 Norov,2S15 NOROV,Soviet Union,VHC
+D,2S3M Akatsiya,2S3M AKATSIYA,Soviet Union,SUP
+D,9K37 Buk,9K37 BUK,Soviet Union,SUP
+D,A 32A Lansen,A 32A LANSEN,Sweden,PLA
+D,A-37B Dragonfly,A-37B DRAGONFLY,South Korea,PLA
+D,A-4F Skyhawk II,A-4F SKYHAWK II,United States,PLA
+D,A-4K Skyhawk,A-4K SKYHAWK,ANZAC,PLA
+D,A-5I,A-5I,North Korea,PLA
+D,A-6A Intruder,A-6A INTRUDER,United States,PLA
+D,A-7E Corsair II,A-7E CORSAIR II,United States,PLA
+D,AHS Mi-8R,AHS Mi-8R,East Germany,REC
+D,Alpha Jet A,ALPHA JET A,West Germany,PLA
+D,Amfibiebil,AMFIBIEBIL,Sweden,VHC
+D,AMX-105 Mk.61,AMX-105 Mk.61,The Netherlands,SUP
+D,AMX-13 AU 105mm,AMX-13 AU 105mm,France,SUP
+D,AMX-13 Harpon,AMX-13 HARPON,France,TNK
+D,AMX-30,AMX-30,France,TNK
+D,AMX-30B,AMX-30B,France,TNK
+D,ASLAV-C,ASLAV-C,ANZAC,LOG
+D,Assault Engineers,ASSAULT ENGINEERS,United States,INF
+D,Assault Pioniers,ASSAULT PIONIERS,ANZAC,INF
+D,AT105C,AT105C,United Kingdom,LOG
+D,ATS-103,ATS-103,North Korea,VHC
+D,AVIA S-105,AVIA S-105,Czechoslavakia,PLA
+D,BAC Strikemaster,BAC STRIKEMASTER,ANZAC,PLA
+D,Bibanchungpo,BIBANCHUNGPO,North Korea,INF
+D,BJ212 PWL78,BJ212 PWL78,China,VHC
+D,BM-21,BM-21,North Korea,SUP
+D,BM-21 Grad,BM-21 GRAD,Soviet Union,SUP
+D,BM-21 Grad,BM-21 GRAD,Soviet Union,SUP
+D,BMD-1,BMD-1,Soviet Union,VHC
+D,BMP-1,BMP-1,Soviet Union,VHC
+D,BMP-1K,BMP-1K,Soviet Union,LOG
+D,BMP-1K Kopa,BMP-1K KOPA,Finland,LOG
+D,BOV Raketas,BOV RAKETAŠ,Yugoslavia,VHC
+D,BOV-1 Polo,BOV-1 POLO,Yugoslavia,VHC
+D,BRDM-1,BRDM-1,Poland,REC
+D,BRDM-2 Konkurs,BRDM-2 KONKURS,Soviet Union,VHC
+D,BRDM-2U,BRDM-2U,Soviet Union,LOG
+D,BTR-40 Pikud,BTR-40 PIKUD,Israel,LOG
+D,BTR-50 Vigilant,BTR-50 VIGILANT,Finland,VHC
+D,BTR-50YVI,BTR-50YVI,Finland,LOG
+D,BTR-60PB,BTR-60PB,Finland,VHC
+D,BTR-70K,BTR-70K,Soviet Union,LOG
+D,Bushranger,BUSHRANGER,ANZAC,HEL
+D,BVP-1,BVP-1,Czechoslavakia,VHC
+D,BVP-1K,BVP-1K,Czechoslavakia,LOG
+D,BWP-1,BWP-1,Poland,VHC
+D,Canadian Rifles,CANADIAN RIFLES,Canada,INF
+D,Centurion 105mm,CENTURION 105mm,Denmark,TNK
+D,Centurion Mk.11,CENTURION Mk.11,Canada,TNK
+D,Centurion Mk.5AT,CENTURION Mk.5AT,Canada,TNK
+D,Centurion Mk.6,CENTURION Mk.6,Canada,TNK
+D,Centurion Mk.7,CENTURION Mk.7,The Netherlands,TNK
+D,Centurion Mk5/2-DK,CENTURION Mk5/2-DK,Denmark,TNK
+D,CF-104 (NOR),CF-104,Norway,PLA
+D,CH-118 Gunship,CH-118 GUNSHIP,Canada,HEL
+D,CH-135,CH-135,Canada,HEL
+D,Chieftain MK.2,CHIEFTAIN Mk.2,United Kingdom,TNK
+D,CH'ONMA-HO,CH'ONMA-HO,North Korea,TNK
+D,CM.170,CM.170,Finland,PLA
+D,Commandos,COMMANDOS,ANZAC,INF
+D,Cougar,COUGAR,Canada,VHC
+D,Diggers,DIGGERS,ANZAC,INF
+D,Etendard IVM,ETENDARD IVM,France,PLA
+D,F 35 Draken,F 35 DRAKEN,Denmark,PLA
+D,F-111E Aardvark,F-111E AARDVARK,United States,PLA
+D,F-16A Fighting Falcon (US),F-16A FIGHTING FALCON,United States,PLA
+D,F-4D Peace Pheasant I,F-4D PEACE PHEASANT I,South Korea,PLA
+D,F-4E Phantom II,F-4E PHANTOM II,ANZAC,PLA
+D,F-4J Phantom II,F-4J PHANTOM II,United States,PLA
+D,F-5,F-5,North Korea,PLA
+D,F-5A,F-5A,South Korea,PLA
+D,F-6C,F-6C,North Korea,PLA
+D,F-86F Kyokko,F-86F KYOKKO,Japan,PLA
+D,Fang Hua Bing,FÁNG HUÀ BING,China,INF
+D,Ferret Mk.1,FERRET Mk.1,Canada,REC
+D,Ferret Mk.2,FERRET Mk.2,ANZAC,REC
+D,FIAT 6616,FIAT 6616,South Korea,REC
+D,Flakpz. M42A1,FLAKPZ. M42A1,West Germany,VHC
+D,Fuchs FÃ¼fu,FUCHS Füfu,West Germany,LOG
+D,FV102 Striker,FV102 STRIKER,United Kingdom,VHC
+D,FV33 Abbot,FV433 ABBOT,United Kingdom,SUP
+D,FV434 Falcon,FV434 FALCON,United Kingdom,SUP
+D,FV701 Ferret,FV701 FERRET,United Kingdom,REC
+D,Genie,GENIE,The Netherlands,INF
+D,Gongbyong,GONGBYONG,North Korea,INF
+D,Gongbyung,GONGBYUNG,South Korea,INF
+D,Gornostrelki,GORNOSTRELKI,Soviet Union,INF
+D,Grizzly CP,GRIZZLY CP,Canada,LOG
+D,Gurkhas,GURKHAS,United Kingdom,INF
+D,Hachi-Ni Shiki CV,HACHI-NI SHIKI CV,Japan,LOG
+D,Haebyung,HAEBYUNG,South Korea,INF
+D,Haer Hjemmevaernet,HÆR HJEMMEVÆRNET,Denmark,INF
+D,Hamer,HAMER,Israel,VHC
+D,Harrier GR.1,HARRIER GR.1,United Kingdom,PLA
+D,Highlanders,HIGHLANDERS,Canada,INF
+D,HMV,HMV,Japan,VHC
+D,HT-40 NRZ 57,HT-40 NRZ 57,Yugoslavia,HEL
+D,IKV 91,IKV 91,Sweden,VHC
+D,iltis Milan 1,ILTIS MILAN 1,West Germany,VHC
+D,J-22 Orao,J-22 ORAO,Yugoslavia,PLA
+D,J 35FS,J 35FS,Finland,PLA
+D,J-5,J-5,China,PLA
+D,Jeep M40,JEEP M40,ANZAC,VHC
+D,Jeogockdae,JEOGOCKDAE,North Korea,INF
+D,Juckwidae,JUCKWIDAE,North Korea,INF
+D,K136 KOORYONG,K136 KOORYONG,South Korea,SUP
+D,K55,K55,South Korea,SUP
+D,Kanonenjagdpanzer,KANONENJAGDPANZER,West Germany,VHC
+D,KHS Mi-8TB,KHS Mi-8TB,East Germany,HEL
+D,Laro 106mm RR,LARO 106mm RR,Denmark,VHC
+D,KM132,KM132,South Korea,VHC
+D,Korps Mariniers,KORPS MARINIERS,The Netherlands,INF
+D,Korshun,KORSHUN,North Korea,VHC
+D,KOT BRDM2U,KOT BRDM2U,Yugoslavia,LOG
+D,KoVogn M48A5,KoVogn M48A5,Norway,LOG
+D,KPz M48A2G,KPz M48A2G,West Germany,TNK
+D,KPz M48A2G2,KPz M48A2G2,West Germany,TNK
+D,KPz T-34/85M,KPz T-34/85M,East Germany,TNK
+D,KPz T-55AM1PB,KPz T-55AM1PB,East Germany,TNK
+D,KPz T-55AM2PB,KPz T-55AM2PB,East Germany,TNK
+D,Kustjägare,KUSTJÄGARE,Sweden,INF
+D,L-11D Sejbr,L-11D SEJBR,Yugoslavia,PLA
+D,L-29RS Delfin,L-29RS DELFIN,Czechoslavakia,PLA
+D,L-39ZA Albatros,L-39ZA ALBATROS,Czechoslavakia,PLA
+D,L-39ZO ALbatros,L-39ZO ALBATROS,Czechoslavakia,PLA
+D,Lahatut Orev,LAHATUT OREV,Israel,HEL
+D,LAV-C2,LAV-C2,United States,LOG
+D,Lu Zhandui,LÙ ZHÀNDUÌ,China,INF
+D,LVRBV 701,LVRBV 701,Sweden,SUP
+D,Lynx AH.1 TOW,LYNX AH.1 TOW,United Kingdom,HEL
+D,M/113A1 FFC,M/113A1 FFC,Denmark,LOG
+D,M1025 Humvee M134,M1025 HUMVEE M134,United States,REC
+D,M108,M108,ANZAC,SUP
+D,M109A2 R.A.,M109A2 R.A.,United Kingdom,SUP
+D,M109A2 R.C.H.A.,M109A2 R.C.H.A.,Canada,SUP
+D,M109A3,M109A3,The Netherlands,SUP
+D,M-1107 Fagot,M-1107 FAGOT,Yugoslavia,VHC
+D,M113 106mm M40,M113 106mm M40,South Korea,VHC
+D,M113 C&R,M113 C&R,Canada,REC
+D,M113 C&V,M113 C&V,The Netherlands,REC
+D,M113A1 FSV,M113A1 FSV,ANZAC,VHC
+D,M113A1 JIHWI-CHA,M113A1 JIHWI-CHA,South Korea,LOG
+D,M114A1,M114A1,United States,LOG
+D,M132 Zippo,M132 ZIPPO,United States,VHC
+D,M42 AAG,M42 AAG,Japan,SUP
+D,M-47 Paton,M-47 PATON,Yugoslavia,TNK
+D,M48 Chaparral,M48 CHAPARRAL,United States,SUP
+D,M48A1,M48A1,Norway,TNK
+D,M48A3 Jihwi-Cha,M48A3 JIHWI-CHA,South Korea,LOG
+D,M48A5,M48A5,Norway,TNK
+D,M48A5K,M48A5K,South Korea,TNK
+D,M53/59 Praga,M53/59 PRAGA,Czechoslavakia,SUP
+D,M551A1 (TTS),M551A1 (TTS),United States,REC
+D,M60A1 AOS,M60A1 AOS,United States,TNK
+D,M60A1 USMC,M60A1 USMC,United States,TNK
+D,M998 Humvee,M998 HUMVEE,United States,VHC
+D,MAR-240,MAR-240,Israel,SUP
+D,MAW,MAW,Canada,INF
+D,MD 500D S-5,MD 500D S-5,North Korea,HEL
+D,MFRW BM-21,MFRW BM-21,East Germany,SUP
+D,Mi-2 URN Zmija,Mi-2 URN ZMIJA,Poland,HEL
+D,Mi-2 URP Salamandra,Mi-2 URP SALAMANDRA,Poland,HEL
+D,Mi-2 URS,Mi-2 URS,Poland,HEL
+D,Mi-2 US,Mi-2 US,Poland,HEL
+D,Mi-4 S-5,Mi-4 S-5,North Korea,HEL
+D,Mi-24A,Mi-24A,Soviet Union,HEL
+D,Mi-4,Mi-4,Czechoslavakia,HEL
+D,Mi-4A,Mi-4A,Soviet Union,HEL
+D,Mi-4AV,Mi-4AV,Soviet Union,HEL
+D,Mi-8R,Mi-8R,Soviet Union,REC
+D,Mi-8T,Mi-8T,Soviet Union,HEL
+D,Mirage III0(A),MIRAGE IIIO(A),ANZAC,PLA
+D,MiG-17F,MiG-17F,East Germany,PLA
+D,MiG-17PF,MiG-17PF,East Germany,PLA
+D,MiG-19PM,MiG-19PM,Poland,PLA
+D,MiG-21Bis (NK),MiG-21Bis,North Korea,PLA
+D,MiG-21PFM,MIG-21PFM,North Korea,PLA
+D,MiG-31,MiG-31,Soviet Union,PLA
+D,Mirage III0(F),MIRAGE IIIO(F),ANZAC,PLA
+D,Mitsubishi JYU-MAT,MITSUBISHI JYU-MAT,Japan,VHC
+D,MRAAW,MRAAW,ANZAC,INF
+D,MT-LB 23M Krak,MT-LB 23M KRAK,Poland,VHC
+D,N-62 Super Galeb,N-62 SUPER GALEB,Yugoslavia,PLA
+D,Nana-San Shiki CV,NANA-SAN SHIKI CV,Japan,LOG
+D,Nana-Yon Shiki A CV,NANA-YON SHIKI A CV,Japan,LOG
+D,NM116,NM116,Norway,REC
+D,OH-6D TOW,OH-6D TOW,Japan,HEL
+D,OT-62B,OT-62B,Czechoslavakia,VHC
+D,OT-64A,OT-64A,Czechoslavakia,VHC
+D,OT-65,OT-65,Czechoslavakia,REC
+D,OT-65A Vydra,OT-65A VYDRA,Czechoslavakia,REC
+D,Panzerjäger,PANZERJÄGER,East Germany,INF
+D,Paratroopers,PARATROOPERS,United Kingdom,INF
+D,PAST Izvidjac,PAST IZVIDJAC,Yugoslavia,REC
+D,PAST Praga,PAST PRAGA,Yugoslavia,VHC
+D,PGZ-63,PGZ-63,China,VHC
+D,PHL-63,PHL-63,China,SUP
+D,PHL-81,PHL-81,China,SUP
+D,PHZ-70,PHZ-70,China,SUP
+D,PLRK Strela-2,PLRK STRELA-2,Czechoslavakia,INF
+D,PLZ-70,PLZ-70,China,SUP
+D,PLZ-83,PLZ-83,China,SUP
+D,PPZR Strzala-2,PPZR STRZALA-2,Poland,INF
+D,PSH 74,PSH 74,Finland,SUP
+D,PT-71,PT-71,Soviet Union,REC
+D,PT-76B,PT-76B,Soviet Union,REC
+D,PT-85,PT-85,Soviet Union,REC
+D,PT-90,PT-90,Soviet Union,TNK
+D,PVRBV 551,PVRBV 551,Sweden,VHC
+D,PVTPJGB RBS-56,PVTPJGB RBS-56,Sweden,VHC
+D,RAKH 76,RAKH 76,Finland,SUP
+D,RAKH 89,RAKH 89,Finland,SUP
+D,Rensou 106mm,RENSOU 106mm,Japan,VHC
+D,Reserveschützen,RESERVESCHÜTZEN,East Germany,INF
+D,RM-70,RM-70,Poland,SUP
+D,Rochev,ROCHEV,Israel,SUP
+D,Rover Milan,ROVER MILAN,ANZAC,VHC
+D,Royal Marines,ROYAL MARINES,United Kingdom,INF
+D,Saperzy,SAPERZY,Poland,INF
+D,Saperzy Szturmowi,SAPERZY SZTURMOWI,Poland,INF
+D,Scorpion 90,SCORPION 90,ANZAC,TNK
+D,Scorpion Light Tank,SCORPION LIGHT TANK,United Kingdom,TNK
+D,Scorpion Light Tank,SCORPION LIGHT TANK,United Kingdom,TNK
+D,SFL-Hb 2S1,SFL-Hb 2S1,East Germany,SUP
+D,SFL-Hb 2S3,SFL-Hb 2S3,East Germany,SUP
+D,Sh'ot Kal,SH'OT KAL,Israel,TNK
+D,Sh'ot Kal Dalet,SH'OT KAL DALET,Israel,TNK
+D,Sinhung,SINHUNG,North Korea,TNK
+D,SK 60B,SK 60B,Sweden,PLA
+D,Skot R-3,SKOT R-3,Poland,LOG
+D,Skot-2A,SKOT-2A,Poland,VHC
+D,Skot-2AP,SKOT-2AP,Poland,VHC
+D,SO-122 Gvozdika,SO-122 GVOZDIKA,Yugoslavia,SUP
+D,Sonderwagen III,SONDERWAGEN III,West Germany,REC
+D,SPW-40PA,SPW-40PA,East Germany,REC
+D,SPW-50PU,SPW-50PU,East Germany,LOG
+D,SPW-60(S),SPW-60(S),East Germany,LOG
+D,SPW-60PB,SPW-60PB,East Germany,VHC
+D,SPW-60PB(ABS),SPW-60PB(ABS),East Germany,REC
+D,SPz BMP-1 SP-1,SPz BMP-1 SP-1,East Germany,VHC
+D,SPz BMP-1 SP-2,SPz BMP-1 SP-2,East Germany,VHC
+D,Stalwart,STALWART,United Kingdom,VHC
+D,Starfighter,STARFIGHTER,Denmark,PLA
+D,Stolly,STOLLY,ANZAC,VHC
+D,Strzelcy Podhalanscy,STRZELCY PODHALANSCY,Poland,INF
+D,Stormingenior,STORMINGENIOR,Norway,INF
+D,Strop 1,STROP 1,Czechoslavakia,SUP
+D,Strv 102,STRV 102,Sweden,TNK
+D,Strv 102R,STRV 102R,Sweden,TNK
+D,Strv 104,STRV 104,Sweden,TNK
+D,Sturmpioniere,STURMPIONIERE,East Germany,INF
+D,Su-7B (POL),Su-7B,Poland,PLA
+D,Su-7BM,Su-7BM,Poland,PLA
+D,SVLR M-77 Oganj,SVLR M-77 OGANJ,Yugoslavia,SUP
+D,Syoujyu-Buntai,SYOUJYU-BUNTAI,Japan,INF
+D,T-55A KOPA,T-55A KOPA,Finland,LOG
+D,T-55A TLD,T-55A TLD,Yugoslavia,TNK
+D,T-55AD-1,T-55AD-1,Poland,LOG
+D,T-55AK,T-55AK,Yugoslavia,LOG
+D,T-55K1,T-55K1,Czechoslavakia,LOG
+D,T-62,T-62,Soviet Union,TNK
+D,T-62 Obr 1975,T-62 obr 1975,Soviet Union,TNK
+D,T-72M (NK),T-72M,North Korea,TNK
+D,TÁNKÈ SHASHOU,TÁNKÈ SHASHOU,China,INF
+D,TO,TO,Yugoslavia,INF
+D,Tokchon 122mm,TOKCHON 122mm,North Korea,SUP
+D,Tokchon 130mm,TOKCHON 130mm,North Korea,SUP
+D,TOPAS R-2M,TOPAS R-2M,Poland,LOG
+D,Topas-2A,TOPAS-2A,Poland,VHC
+D,Topas-2AP,TOPAS-2AP,Poland,VHC
+D,TOW Defender,TOW DEFENDER,Denmark,HEL
+D,Type 59-I,Type 59-I,North Korea,TNK
+D,Type 59-IB,Type 59-IB,North Korea,TNK
+D,Tzanhanim,TZANHANIM,Israel,INF
+D,UAZ-469 KPV,UAZ-469 KPV,Soviet Union,REC
+D,US Marines,US MARINES,United States,INF
+D,V-150 76mm,V-150 76mm,United States,VHC
+D,VAB PC,VAB PC,France,LOG
+D,VKB M-60PK,VKB M-60PK,Yugoslavia,LOG
+D,VSOT-64A/R2,VSOT-64A/R2,Czechoslavakia,LOG
+D,VSOT-64A/R2M,VSOT-64A/R2M,Czechoslavakia,LOG
+D,VTT-323 Susong-Po,VTT-323 SUSONG-PO,North Korea,VHC
+D,Vuurploeg,VUURPLOEG,The Netherlands,INF
+D,Vuurploeg '95,VUURPLOEG '95,The Netherlands,INF
+D,Wachregiment,WACHREGIMENT,East Germany,INF
+D,XA-180 KOPA,XA-180 KOPA,Finland,LOG
+D,XA-186NO KPV,XA-186NO KPV,Norway,LOG
+D,YAK-38,YAK-38,Soviet Union,PLA
+D,YAK-38M,YAK-38M,Soviet Union,PLA
+D,Yubeiyi,YUBÈIYÌ,China,INF
+D,Yuckjeondae,YUCKJEONDAE,North Korea,INF
+D,Z-5A,Z-5A,China,HEL
+D,ZBD-86,ZBD-86,China,VHC
+D,ZTS-63-I,ZTS-63-I,China,TNK
+D,ZTZ-59-II,ZTZ-59-II,China,TNK
+D,10pts Supply Vehicles,10pts Supply Vehicles,MISC,MISC
+D,15pts MG Helos,15pts MG Helos,MISC,MISC
+D,5pt Jeeps with 50 km/h,5pt Jeeps with 50 km/h,MISC,MISC
+D,Every Supply Helo less than 75pts,Every Supply Helo less than 75pts,MISC,MISC
+D,Jeep CVs,Jeep CVs,MISC,MISC
+E,Alouette SS-11,ALOUETTE SS-11,The Netherlands,HEL
+E,AMX-PRAT,AMX-PRAT,The Netherlands,VHC
+E,ASLAV-S,ASLAV-S,ANZAC,REC
+E,AufklFz UAZ,AufklFz UAZ,East Germany,REC
+E,AufkPz BRM-1,AufkPz BRM-1,East Germany,REC
+E,Bazak,BAZAK,Israel,INF
+E,BJ212 ZC,BJ212 ZC,China,REC
+E,Blowpipe,BLOWPIPE,Canada,INF
+E,BM-24 (NK),BM-24,North Korea,SUP
+E,BM-24 (POL),BM-24M,Poland,SUP
+E,BPzV Svatava,BPzV SVATAVA,Czechoslavakia,REC
+E,BRDM-1 HJ-73,BRDM-1 HJ-73,China,VHC
+E,BRDM-2 Malutka-P,BRDM-2 MALUTKA-P,Poland,VHC
+E,BRDM-2 Malyutka,BRDM-2 MALYUTKA,North Korea,VHC
+E,BRDM-2 Malyutka-P,BRDM-2 MALYUTKA-P,Soviet Union,VHC
+E,BRM-1K,BRM-1K,Soviet Union,REC
+E,BUFFALO IV,BUFFALO IV,United Kingdom,VHC
+E,BWR-1D,BWR-1D,Poland,REC
+E,CH-118 SS-11,CH-118 SS-11,Canada,HEL
+E,Djapas Orev,DJAPAS OREV,Israel,VHC
+E,EPBV 90,EPBV 90,Sweden,REC
+E,Ferret Entac,FERRET ENTAC,ANZAC,VHC
+E,Fla-Kom Strela-2,Fla-Kom STRELA-2,East Germany,INF
+E,Fliegerfaust,FLIEGERFAUST,West Germany,INF
+E,FV601 Saladin,FV601 SALADIN,United Kingdom,VHC
+E,Gaz-69A,GAZ-69A,Finland,REC
+E,Girrafe TOW,GIRRAFE TOW,Israel,VHC
+E,Hemvärnsmän,HEMVÄRNSMÄN,Sweden,INF
+E,HN-5A,HN-5A,China,INF
+E,HN-5B,HN-5B,China,INF
+E,HYU-SAM Redeye,HYU-SAM REDEYE,South Korea,INF
+E,ILTIS Aufk.,ILTIS Aufk.,West Germany,REC
+E,ILTIS Scout,ILTIS SCOUT,Canada,REC
+E,K111,K111,South Korea,REC
+E,KM1131 TOW,KM113A1 TOW,South Korea,VHC
+E,L3304,L3304,Sweden,REC
+E,LAAD Blowpipe,LAAD BLOWPIPE,United Kingdom,INF
+E,LARO C&V,LARO C&V,The Netherlands,REC
+E,Laro TOW,LARO TOW,Denmark,VHC
+E,LLRkt Hamlet,LLRkt HAMLET,Denmark,INF
+E,LRPV Perentie,LRPV PERENTIE,ANZAC,REC
+E,LRPV Rover,LRPV ROVER,ANZAC,REC
+E,LVKV fm/43,LVKV fm/43,Sweden,SUP
+E,LVT-4,LVT-4,The Netherlands,VHC
+E,M/113A1 TOW,M/113A1 TOW,Denmark,VHC
+E,M-1107,M-1107,Yugoslavia,REC
+E,M113A1 Minigun,M113A1 MINIGUN,ANZAC,VHC
+E,M151A2 FAV,M151A2 FAV,United States,REC
+E,M151A2 MUTT,M151A2 MUTT,United States,REC
+E,M201,M201,France,REC
+E,M24,M24,Norway,TNK
+E,M325 Patrol,M325 PATROL,Israel,REC
+E,MD 500D Susong-Po,MD 500D SUSONG-PO,North Korea,HEL
+E,MFRW BM-24,MFRW BM-24,East Germany,SUP
+E,Mi-2 URP-G Gniewosz,Mi-2 URP-G GNIEWOSZ,Poland,HEL
+E,Mi-8 Gunship,Mi-8 GUNSHIP,North Korea,HEL
+E,Mitsubishi Mat,MITSUBISHI MAT,Japan,VHC
+E,Nostoväki,NOSTOVÄKI,Finland,INF
+E,Opklarings M/151,OPKLARINGS M/151,Denmark,REC
+E,OT-65RL,OT-65RL,Czechoslavakia,REC
+E,Raketenjagdpanzer 1,RAKETENJAGDPANZER 1,West Germany,VHC
+E,Raketenjagdpanzer 2,RAKETENJAGDPANZER 2,West Germany,VHC
+E,Redeye,REDEYE,ANZAC,INF
+E,Rover,ROVER,ANZAC,REC
+E,Rover Pinky,ROVER PINKY,United Kingdom,REC
+E,Rover REKV,ROVER REKV,Norway,REC
+E,Spejdervogn M/95,SPEJDERVOGN M/95,Denmark,REC
+E,Strela-2,STRELA-2,North Korea,INF
+E,Type 85 Susong-Po,TYPE 85 SUSONG-PO,North Korea,VHC
+E,UAZ-469,UAZ-469,Soviet Union,REC
+E,UAZ-469 Plamya,UAZ-469 PLAMYA,Soviet Union,REC
+E,UAZ-469A vz.59,UAZ-469A vz.59,Czechoslavakia,REC
+E,UAZ-469A ZWIAD.,UAZ-469A ZWIAD.,Poland,REC
+E,VAB RASIT,VAB RASIT,France,REC
+E,VBL,VBL,France,REC
+E,Wiesel 1 TOW-2,WIESEL 1 TOW-2,West Germany,VHC
+E,YP-408 PW-RDR,YP-408 PW-RDR,The Netherlands,REC
+E,ALL Command Helicopters,ALL Command Helicopters,MISC,MISC
